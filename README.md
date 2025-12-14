@@ -1,30 +1,15 @@
-|![](media/unilogo.gif)                             |
-|:-------------------------------------------------:|
-|             **Universität Stuttgart**             |
-| Institut für Signalverarbeitung und Systemtheorie |
-|               Prof. Dr.-Ing. B. Yang              |
-|![](media/isslogocolor.gif)                        |
+# Collision-Aware Trajectory Prediction for Modified Driving Scenarios
 
-# Bachelor's thesis / Resarch thesis / Master's thesis (Sxxx / Dxxxx)
+**Student:** Parth (st188889)  
+**Duration:** Dec 1, 2024 - May 31, 2025
 
-# Title of the thesis
-## Student
-| Name       | Max Mustermann                   |
-|------------|----------------------------------|
-| Major      | Elektro- und Informationstechnik |
-| Begin      | xx.xx.xxxx                       |
-| End        | xx.xx.xxxx                       |
-| Supervisor | xxxx                             |
+## Setup
+```bash
+cd ~/Downloads/MastersThesis/d1551
+source env/bin/activate
+```
 
-## Abstract
-Put your abstract here.
-
-## Thesis
-![Thesis](thesis/iss-thesis.pdf)
-
-## Presentation
-![Presentation (Latex)](presentation/beamer-template-iss/iss-beamer-pres-template.pdf)
-
-![Presentation (PowerPoint)](presentation/ISS_template.ppt)
-
-![Presentation (OpenOffice)](presentation/ISS_template.odp)
+## Week 1: Data Foundation
+- Day 1-2: Environment + nuScenes download
+- Day 3-4: Data loader implementation
+- Day 5-7: Visualization + metrics

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pth
+*.ckpt
+data/
+env/
+.vscode/
+*.log
+results/
+checkpoints/
+.DS_Store
