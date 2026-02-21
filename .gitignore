@@ -9,3 +9,9 @@ env/
 results/
 checkpoints/
 .DS_Store
+# Model checkpoints - too large for git
+experiments/**/*.pt
+# Python cache
+__pycache__/
+*.pyc
+env/
