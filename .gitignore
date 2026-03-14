@@ -15,3 +15,14 @@ experiments/**/*.pt
 __pycache__/
 *.pyc
 env/
+
+# Large files - don't track
+*.pt
+*.pkl
+data/
+logs/*.out
+logs/*.err
+slurm-*.out
+__pycache__/
+*.pyc
+outputs/thesis_figures/*.png
