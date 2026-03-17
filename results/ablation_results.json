@@ -1,0 +1,32 @@
+{
+  "no_prov": {
+    "label": "DA-CA-LSTM (no provenance)",
+    "clean": {
+      "ade": 3.8315516647456347,
+      "fde": 9.045994505809576,
+      "collision_rate": 31.591368846931893
+    },
+    "adv": {
+      "ade": 3.705878907024599,
+      "fde": 8.764575465346498,
+      "collision_rate": 74.173971679029
+    },
+    "ade_degradation": -3.279944229314692,
+    "col_degradation": 42.5826028320971
+  },
+  "with_prov": {
+    "label": "DA-CA-LSTM (with provenance)",
+    "clean": {
+      "ade": 4.179247631738496,
+      "fde": 9.68150226342029,
+      "collision_rate": 33.17599460552933
+    },
+    "adv": {
+      "ade": 3.066673252379882,
+      "fde": 7.039073146547461,
+      "collision_rate": 78.28725556304788
+    },
+    "ade_degradation": -26.621403596891007,
+    "col_degradation": 45.111260957518546
+  }
+}

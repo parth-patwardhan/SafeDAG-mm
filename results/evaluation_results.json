@@ -1,0 +1,50 @@
+{
+  "Baseline LSTM_clean": {
+    "ade": 3.6005305799021965,
+    "fde": 8.779294229127009,
+    "collision_rate": 33.27714093054619,
+    "n_samples": 2966
+  },
+  "Baseline LSTM_adv": {
+    "ade": 3.6005305799021965,
+    "fde": 8.779294229127009,
+    "collision_rate": 76.97235333782872,
+    "n_samples": 2966
+  },
+  "Baseline LSTM_degradation": {
+    "ade_increase_pct": 0.0,
+    "collision_rate_increase": 43.69521240728253
+  },
+  "CA-LSTM_clean": {
+    "ade": 3.8815834893319385,
+    "fde": 9.41705477889062,
+    "collision_rate": 36.14295347269049,
+    "n_samples": 2966
+  },
+  "CA-LSTM_adv": {
+    "ade": 3.8602368372692824,
+    "fde": 9.365183862784045,
+    "collision_rate": 75.48887390424814,
+    "n_samples": 2966
+  },
+  "CA-LSTM_degradation": {
+    "ade_increase_pct": -0.5499470028488339,
+    "collision_rate_increase": 39.345920431557644
+  },
+  "DA-CA-LSTM (ours)_clean": {
+    "ade": 22.538963081381727,
+    "fde": 45.05524456746178,
+    "collision_rate": 37.35670937289278,
+    "n_samples": 2966
+  },
+  "DA-CA-LSTM (ours)_adv": {
+    "ade": 1.8224211782242146,
+    "fde": 4.549052699140586,
+    "collision_rate": 90.45853000674309,
+    "n_samples": 2966
+  },
+  "DA-CA-LSTM (ours)_degradation": {
+    "ade_increase_pct": -91.91435217474746,
+    "collision_rate_increase": 53.10182063385031
+  }
+}
