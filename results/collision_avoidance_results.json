@@ -1,0 +1,102 @@
+{
+  "Low (\u03bb=0.3)": {
+    "config": {
+      "name": "Low (\u03bb=0.3)",
+      "lambda_col": 0.3,
+      "lambda_exp": 0.0
+    },
+    "clean": {
+      "ade": 8.536756186411337,
+      "fde": 17.847842808566682,
+      "collision_rate_raw": 45.14497639919083,
+      "collision_rate_safe": 45.14497639919083
+    },
+    "adv_raw": {
+      "ade": 8.548587338633418,
+      "fde": 17.84760509275367,
+      "collision_rate_raw": 63.182737693863785,
+      "collision_rate_safe": 63.182737693863785
+    },
+    "adv_with_safety": {
+      "ade": 9.474824774972667,
+      "fde": 17.84760509275367,
+      "collision_rate_raw": 63.182737693863785,
+      "collision_rate_safe": 7.99055967633176
+    }
+  },
+  "Medium (\u03bb=2.0)": {
+    "config": {
+      "name": "Medium (\u03bb=2.0)",
+      "lambda_col": 2.0,
+      "lambda_exp": 0.5
+    },
+    "clean": {
+      "ade": 5.75391166367325,
+      "fde": 13.471599680000436,
+      "collision_rate_raw": 40.424814565070804,
+      "collision_rate_safe": 40.424814565070804
+    },
+    "adv_raw": {
+      "ade": 5.758985981194457,
+      "fde": 13.48136862617084,
+      "collision_rate_raw": 69.21780175320296,
+      "collision_rate_safe": 69.21780175320296
+    },
+    "adv_with_safety": {
+      "ade": 6.699538639065227,
+      "fde": 13.48136862617084,
+      "collision_rate_raw": 69.21780175320296,
+      "collision_rate_safe": 7.383681726230614
+    }
+  },
+  "High (\u03bb=5.0)": {
+    "config": {
+      "name": "High (\u03bb=5.0)",
+      "lambda_col": 5.0,
+      "lambda_exp": 1.0
+    },
+    "clean": {
+      "ade": 4.431435120584028,
+      "fde": 10.25538474298255,
+      "collision_rate_raw": 28.65812542144302,
+      "collision_rate_safe": 28.65812542144302
+    },
+    "adv_raw": {
+      "ade": 4.338532414857552,
+      "fde": 10.051701216769436,
+      "collision_rate_raw": 67.06001348617667,
+      "collision_rate_safe": 67.06001348617667
+    },
+    "adv_with_safety": {
+      "ade": 5.156771994489154,
+      "fde": 10.051701216769436,
+      "collision_rate_raw": 67.06001348617667,
+      "collision_rate_safe": 5.731625084288605
+    }
+  },
+  "Extreme (\u03bb=10.0)": {
+    "config": {
+      "name": "Extreme (\u03bb=10.0)",
+      "lambda_col": 10.0,
+      "lambda_exp": 3.0
+    },
+    "clean": {
+      "ade": 4.5476775666245395,
+      "fde": 9.82492231609286,
+      "collision_rate_raw": 18.88064733648011,
+      "collision_rate_safe": 18.88064733648011
+    },
+    "adv_raw": {
+      "ade": 4.600224144400091,
+      "fde": 9.610187146991029,
+      "collision_rate_raw": 56.16992582602832,
+      "collision_rate_safe": 56.16992582602832
+    },
+    "adv_with_safety": {
+      "ade": 5.112223312489824,
+      "fde": 9.610187146991029,
+      "collision_rate_raw": 56.16992582602832,
+      "collision_rate_safe": 6.304787592717465
+    }
+  }
+}
