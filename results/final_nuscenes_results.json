@@ -1,0 +1,50 @@
+{
+  "Baseline LSTM": {
+    "clean": {
+      "ade": 3.658970401387386,
+      "fde": 8.76527183207868,
+      "collision_rate": 20.043219881145326,
+      "offroad_rate": 7.995678011885467
+    },
+    "adv": {
+      "ade": 3.658970401387386,
+      "fde": 8.76527183207868,
+      "collision_rate": 70.71853052404106,
+      "offroad_rate": 7.995678011885467
+    },
+    "ade_degradation": 0.0,
+    "col_degradation": 50.67531064289573
+  },
+  "CA-LSTM": {
+    "clean": {
+      "ade": 4.094636770634475,
+      "fde": 9.73255376380917,
+      "collision_rate": 21.71799027552674,
+      "offroad_rate": 8.049702863317126
+    },
+    "adv": {
+      "ade": 4.029865023833491,
+      "fde": 9.604576590232982,
+      "collision_rate": 67.36898973527823,
+      "offroad_rate": 8.049702863317126
+    },
+    "ade_degradation": -1.5818679514018898,
+    "col_degradation": 45.65099945975149
+  },
+  "SafeDAG-LSTM (ours)": {
+    "clean": {
+      "ade": 4.2509186595501225,
+      "fde": 9.36784645342653,
+      "collision_rate": 1.0264721772015126,
+      "offroad_rate": 8.049702863317126
+    },
+    "adv": {
+      "ade": 4.292493652775763,
+      "fde": 9.369943378085642,
+      "collision_rate": 5.240410588870881,
+      "offroad_rate": 7.995678011885467
+    },
+    "ade_degradation": 0.9780237298175,
+    "col_degradation": 4.213938411669368
+  }
+}
