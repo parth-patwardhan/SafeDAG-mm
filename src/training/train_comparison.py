@@ -49,7 +49,7 @@ def train_model(model, train_loader, val_loader, device, epochs, lr, name,
     """Train any model type."""
 
     if model_type == "safedag":
-        criterion = SafeDAGLoss(lambda_col=0.15, lambda_road=0.05, lambda_smooth=0.05)
+        criterion = SafeDAGLoss(lambda_col=0.15, lambda_road=1.0, lambda_smooth=0.05)
     elif model_type == "trajectronpp":
         criterion = TrajectronPPLoss(kl_weight=0.1)
     elif model_type == "qcnet":
@@ -170,7 +170,7 @@ def evaluate_model(model, loader, device, model_type):
             bd = torch.norm(pred_exp - bound_exp, dim=-1)
             bd = bd + (1 - bmask).unsqueeze(1) * 1e9
             min_bd = bd.min(dim=-1).values.mean(dim=-1)
-            offroad += (min_bd > 20.0).sum().item()
+            offroad += (min_bd > 15.0).sum().item()
 
         total += obs.size(0)
 
