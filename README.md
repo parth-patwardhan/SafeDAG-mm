@@ -4,7 +4,7 @@
 **Student:** Parth Patwardhan (st188889)
 **Supervisor:** Prof. Dr. Bin Yang
 **Advisor:** Khaled Sayem
-**Period:** December 2024 – May 2025
+**Period:** December 2025 – May 2026
 
 ---
 
