@@ -44,3 +44,17 @@ outputs/thesis_figures/final_visualization/
 outputs/thesis_figures/bev_maps/
 outputs/thesis_figures/videos/
 outputs/thesis_figures/closed_loop_demo/
+
+# ─── Phase 12: SafeDAG-MM artifacts ──────────────────────────────
+outputs/thesis_figures/final_safedag_mm_videos/
+outputs/thesis_figures/final_safe_videos_v2/
+outputs/thesis_figures/05_qualitative_scenes/
+outputs/thesis_figures/adversarial_viz/
+outputs/thesis_figures/camera_bev_combined/
+outputs/thesis_figures/final_videos/
+outputs/thesis_figures/hard_safe_videos/
+outputs/thesis_figures/original_vs_adv/
+outputs/thesis_figures/premium_videos/
+outputs/thesis_figures/safedag_knockout/
+# but keep the small selected thesis PNGs (under outputs/thesis_figures/*.png)
+!outputs/thesis_figures/*.png
