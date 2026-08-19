@@ -1,0 +1,472 @@
+{
+  "config": {
+    "output_dir": "/no_backups/d1551/d1551/results/v2_1pt0/ablation_cf",
+    "ckpt_nuscenes": "/no_backups/d1551/d1551/checkpoints/final_mm_nuscenes/safedag_mm.pt",
+    "ckpt_challenger": "/no_backups/d1551/d1551/checkpoints/final_mm_challenger/safedag_mm.pt",
+    "nuscenes_base": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/base_with_road.pkl",
+    "nuscenes_adv": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/adv_val.pkl",
+    "challenger_base": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_challenger/base_with_road.pkl",
+    "challenger_adv": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_challenger/adv_val.pkl",
+    "batch_size": 64,
+    "safety_radius": 4.0,
+    "device": "auto"
+  },
+  "results": {
+    "NN_clean": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 9254,
+        "ade_mean": 3.247795605322703,
+        "fde_mean": 7.513016816196373,
+        "pt_col_pct": 26.442619407823642,
+        "obb_col_pct": 55.12210935811541,
+        "feasibility_pct": 86.89215474389454,
+        "min_sep_mean": 4.968567724946998,
+        "min_sep_min": 0.004839960485696793
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 9254,
+        "ade_mean": 3.247795605322703,
+        "fde_mean": 7.513016816196373,
+        "pt_col_pct": 26.442619407823642,
+        "obb_col_pct": 55.12210935811541,
+        "feasibility_pct": 86.89215474389454,
+        "min_sep_mean": 4.968567724946998,
+        "min_sep_min": 0.004839960485696793
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 9254,
+        "ade_mean": 3.5388302500870363,
+        "fde_mean": 7.766360591989415,
+        "pt_col_pct": 1.3723795115625677,
+        "obb_col_pct": 17.484331100064836,
+        "feasibility_pct": 72.86578776745192,
+        "min_sep_mean": 6.009878203048294,
+        "min_sep_min": 0.27429218104875513
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 9254,
+        "ade_mean": 4.009837915217263,
+        "fde_mean": 8.82776624474608,
+        "pt_col_pct": 5.478711908363951,
+        "obb_col_pct": 18.132699373244,
+        "feasibility_pct": 98.28182407607521,
+        "min_sep_mean": 5.883200009346107,
+        "min_sep_min": 0.08383752335242887
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 9254,
+        "ade_mean": 4.009989724367791,
+        "fde_mean": 8.869499661904186,
+        "pt_col_pct": 0.2809595850443052,
+        "obb_col_pct": 4.462934947049924,
+        "feasibility_pct": 99.60017289820618,
+        "min_sep_mean": 6.1018111831808355,
+        "min_sep_min": 0.44891918884544557
+      }
+    },
+    "NN_adv": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 1851,
+        "ade_mean": 4.162383167357911,
+        "fde_mean": 9.589050812736307,
+        "pt_col_pct": 76.76931388438682,
+        "obb_col_pct": 87.52025931928688,
+        "feasibility_pct": 83.36034575904915,
+        "min_sep_mean": 1.7687212186480603,
+        "min_sep_min": 0.01775590516626835
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 1851,
+        "ade_mean": 4.162383167357911,
+        "fde_mean": 9.589050812736307,
+        "pt_col_pct": 76.76931388438682,
+        "obb_col_pct": 87.52025931928688,
+        "feasibility_pct": 83.36034575904915,
+        "min_sep_mean": 1.7687212186480603,
+        "min_sep_min": 0.01775590516626835
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 1851,
+        "ade_mean": 4.645302872061557,
+        "fde_mean": 9.913736592265469,
+        "pt_col_pct": 6.158833063209076,
+        "obb_col_pct": 60.129659643435986,
+        "feasibility_pct": 18.80064829821718,
+        "min_sep_mean": 3.76449841248515,
+        "min_sep_min": 0.0691443556065977
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 1851,
+        "ade_mean": 6.100201474775126,
+        "fde_mean": 13.343614795511376,
+        "pt_col_pct": 28.84927066450567,
+        "obb_col_pct": 58.995137763371154,
+        "feasibility_pct": 88.3846569421934,
+        "min_sep_mean": 3.2595602240482773,
+        "min_sep_min": 0.05286308730249424
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 1851,
+        "ade_mean": 6.748134646364542,
+        "fde_mean": 14.963429216318799,
+        "pt_col_pct": 1.3506212857914641,
+        "obb_col_pct": 18.74662344678552,
+        "feasibility_pct": 96.11021069692059,
+        "min_sep_mean": 3.9702397802731473,
+        "min_sep_min": 0.17723968300526916
+      }
+    },
+    "NC_clean": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 1591,
+        "ade_mean": 3.407323519593324,
+        "fde_mean": 8.023315453289591,
+        "pt_col_pct": 28.66121935889378,
+        "obb_col_pct": 63.54494028912634,
+        "feasibility_pct": 88.12067881835324,
+        "min_sep_mean": 4.276204704688973,
+        "min_sep_min": 0.004860511049628258
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 1591,
+        "ade_mean": 3.407323519593324,
+        "fde_mean": 8.023315453289591,
+        "pt_col_pct": 28.66121935889378,
+        "obb_col_pct": 63.54494028912634,
+        "feasibility_pct": 88.12067881835324,
+        "min_sep_mean": 4.276204704688973,
+        "min_sep_min": 0.004860511049628258
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 1591,
+        "ade_mean": 3.580397687905281,
+        "fde_mean": 8.106082609178777,
+        "pt_col_pct": 1.257071024512885,
+        "obb_col_pct": 19.736015084852294,
+        "feasibility_pct": 68.95034569453175,
+        "min_sep_mean": 5.392849487975282,
+        "min_sep_min": 0.5247587751642132
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 1591,
+        "ade_mean": 3.986211168849381,
+        "fde_mean": 9.024549681945336,
+        "pt_col_pct": 6.159648020113137,
+        "obb_col_pct": 22.50157133878064,
+        "feasibility_pct": 98.17724701445631,
+        "min_sep_mean": 5.251224527157928,
+        "min_sep_min": 0.14528084961590587
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 1591,
+        "ade_mean": 3.850360178403115,
+        "fde_mean": 8.642034937124336,
+        "pt_col_pct": 0.3771213073538655,
+        "obb_col_pct": 5.593966059082338,
+        "feasibility_pct": 99.62287869264614,
+        "min_sep_mean": 5.495003616892579,
+        "min_sep_min": 0.7377595353198991
+      }
+    },
+    "NC_adv": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 319,
+        "ade_mean": 3.1551383938348407,
+        "fde_mean": 7.606810165656771,
+        "pt_col_pct": 93.73040752351098,
+        "obb_col_pct": 97.17868338557993,
+        "feasibility_pct": 89.0282131661442,
+        "min_sep_mean": 1.3227466040299651,
+        "min_sep_min": 0.009660843759775162
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 319,
+        "ade_mean": 3.1551383938348407,
+        "fde_mean": 7.606810165656771,
+        "pt_col_pct": 93.73040752351098,
+        "obb_col_pct": 97.17868338557993,
+        "feasibility_pct": 89.0282131661442,
+        "min_sep_mean": 1.3227466040299651,
+        "min_sep_min": 0.009660843759775162
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 319,
+        "ade_mean": 3.709762389583236,
+        "fde_mean": 7.980923004726176,
+        "pt_col_pct": 2.19435736677116,
+        "obb_col_pct": 63.322884012539184,
+        "feasibility_pct": 12.852664576802509,
+        "min_sep_mean": 3.593639487065614,
+        "min_sep_min": 0.6680705142499982
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 319,
+        "ade_mean": 5.440247076799,
+        "fde_mean": 12.490706797300176,
+        "pt_col_pct": 28.213166144200624,
+        "obb_col_pct": 61.12852664576802,
+        "feasibility_pct": 85.26645768025078,
+        "min_sep_mean": 3.0816925313041277,
+        "min_sep_min": 0.09399497643370282
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 319,
+        "ade_mean": 5.924655304662672,
+        "fde_mean": 13.783374512273863,
+        "pt_col_pct": 3.1347962382445136,
+        "obb_col_pct": 23.510971786833856,
+        "feasibility_pct": 95.92476489028213,
+        "min_sep_mean": 3.6493104294549896,
+        "min_sep_min": 0.09399497643370282
+      }
+    },
+    "CC_clean": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 1591,
+        "ade_mean": 3.508143933125819,
+        "fde_mean": 7.699996285955349,
+        "pt_col_pct": 27.215587680703962,
+        "obb_col_pct": 62.16216216216216,
+        "feasibility_pct": 66.12193588937775,
+        "min_sep_mean": 4.404029788211747,
+        "min_sep_min": 0.01626577228307724
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 1591,
+        "ade_mean": 3.508143933125819,
+        "fde_mean": 7.699996285955349,
+        "pt_col_pct": 27.215587680703962,
+        "obb_col_pct": 62.16216216216216,
+        "feasibility_pct": 66.12193588937775,
+        "min_sep_mean": 4.404029788211747,
+        "min_sep_min": 0.01626577228307724
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 1591,
+        "ade_mean": 3.6635466268855645,
+        "fde_mean": 7.7721673407711425,
+        "pt_col_pct": 0.251414204902577,
+        "obb_col_pct": 19.296040226272783,
+        "feasibility_pct": 65.55625392834695,
+        "min_sep_mean": 5.509197120605266,
+        "min_sep_min": 0.7404257926376208
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 1591,
+        "ade_mean": 4.098667668584523,
+        "fde_mean": 8.9165681297613,
+        "pt_col_pct": 6.411062225015714,
+        "obb_col_pct": 21.93588937774984,
+        "feasibility_pct": 98.36580766813326,
+        "min_sep_mean": 5.350193632128661,
+        "min_sep_min": 0.1149792837081165
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 1591,
+        "ade_mean": 4.006635559222184,
+        "fde_mean": 8.695631742868564,
+        "pt_col_pct": 0.3771213073538655,
+        "obb_col_pct": 7.165304839723445,
+        "feasibility_pct": 99.68573224387178,
+        "min_sep_mean": 5.55785073330189,
+        "min_sep_min": 0.894909346675162
+      }
+    },
+    "CC_adv": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 319,
+        "ade_mean": 4.677367352112707,
+        "fde_mean": 11.173358321657002,
+        "pt_col_pct": 68.96551724137932,
+        "obb_col_pct": 86.20689655172413,
+        "feasibility_pct": 69.27899686520375,
+        "min_sep_mean": 1.99968557396092,
+        "min_sep_min": 0.08667796850204468
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 319,
+        "ade_mean": 4.677367352112707,
+        "fde_mean": 11.173358321657002,
+        "pt_col_pct": 68.96551724137932,
+        "obb_col_pct": 86.20689655172413,
+        "feasibility_pct": 69.27899686520375,
+        "min_sep_mean": 1.99968557396092,
+        "min_sep_min": 0.08667796850204468
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 319,
+        "ade_mean": 5.058897852937288,
+        "fde_mean": 11.373041645778262,
+        "pt_col_pct": 2.19435736677116,
+        "obb_col_pct": 51.724137931034484,
+        "feasibility_pct": 17.86833855799373,
+        "min_sep_mean": 3.8870050038514075,
+        "min_sep_min": 1.2664608562107882
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 319,
+        "ade_mean": 6.2429967103434185,
+        "fde_mean": 14.255803878074111,
+        "pt_col_pct": 20.689655172413794,
+        "obb_col_pct": 52.66457680250783,
+        "feasibility_pct": 91.22257053291536,
+        "min_sep_mean": 3.513516804009923,
+        "min_sep_min": 0.3910556490056094
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 319,
+        "ade_mean": 6.367070876512048,
+        "fde_mean": 14.682237835248442,
+        "pt_col_pct": 0.9404388714733543,
+        "obb_col_pct": 22.570532915360502,
+        "feasibility_pct": 97.17868338557993,
+        "min_sep_mean": 3.891860310851665,
+        "min_sep_min": 1.3496078693175373
+      }
+    },
+    "CN_clean": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 9254,
+        "ade_mean": 5.897777892325515,
+        "fde_mean": 13.184710313935378,
+        "pt_col_pct": 29.263021396153015,
+        "obb_col_pct": 59.4013399610979,
+        "feasibility_pct": 55.964988113248324,
+        "min_sep_mean": 4.715080675509176,
+        "min_sep_min": 0.010160718113183975
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 9254,
+        "ade_mean": 5.897777892325515,
+        "fde_mean": 13.184710313935378,
+        "pt_col_pct": 29.263021396153015,
+        "obb_col_pct": 59.4013399610979,
+        "feasibility_pct": 55.964988113248324,
+        "min_sep_mean": 4.715080675509176,
+        "min_sep_min": 0.010160718113183975
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 9254,
+        "ade_mean": 6.108950056244919,
+        "fde_mean": 13.299081030399138,
+        "pt_col_pct": 1.1670628917224983,
+        "obb_col_pct": 19.69958936676032,
+        "feasibility_pct": 54.90598660038902,
+        "min_sep_mean": 5.821445364345348,
+        "min_sep_min": 0.3551094492039832
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 9254,
+        "ade_mean": 6.4078470711973505,
+        "fde_mean": 13.882183079210847,
+        "pt_col_pct": 6.202723146747353,
+        "obb_col_pct": 20.553274259779556,
+        "feasibility_pct": 97.4389453209423,
+        "min_sep_mean": 5.717756386151297,
+        "min_sep_min": 0.053631383213236905
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 9254,
+        "ade_mean": 6.291221614276064,
+        "fde_mean": 13.6724089557393,
+        "pt_col_pct": 0.17289820618111088,
+        "obb_col_pct": 4.4521288091636055,
+        "feasibility_pct": 99.7190404149557,
+        "min_sep_mean": 5.946412056680247,
+        "min_sep_min": 0.14276441589683533
+      }
+    },
+    "CN_adv": {
+      "model_only": {
+        "label": "Model only (top-1 by confidence)",
+        "n_samples": 1851,
+        "ade_mean": 6.0602074327628594,
+        "fde_mean": 13.46097672103161,
+        "pt_col_pct": 67.58508914100486,
+        "obb_col_pct": 81.19935170178282,
+        "feasibility_pct": 59.427336574824416,
+        "min_sep_mean": 2.2713344892233343,
+        "min_sep_min": 0.008836525492370129
+      },
+      "soft_safety": {
+        "label": "+ Soft safety loss (training-time)",
+        "n_samples": 1851,
+        "ade_mean": 6.0602074327628594,
+        "fde_mean": 13.46097672103161,
+        "pt_col_pct": 67.58508914100486,
+        "obb_col_pct": 81.19935170178282,
+        "feasibility_pct": 59.427336574824416,
+        "min_sep_mean": 2.2713344892233343,
+        "min_sep_min": 0.008836525492370129
+      },
+      "proj_only": {
+        "label": "+ OBB hard projection",
+        "n_samples": 1851,
+        "ade_mean": 6.408222626820934,
+        "fde_mean": 13.632513695392994,
+        "pt_col_pct": 3.403565640194489,
+        "obb_col_pct": 48.51431658562939,
+        "feasibility_pct": 21.339816315505132,
+        "min_sep_mean": 4.044339316084571,
+        "min_sep_min": 0.2931523754314379
+      },
+      "proj_smooth": {
+        "label": "+ Kinematic smoother",
+        "n_samples": 1851,
+        "ade_mean": 7.707706000011164,
+        "fde_mean": 16.644006761350443,
+        "pt_col_pct": 21.71799027552674,
+        "obb_col_pct": 50.02701242571583,
+        "feasibility_pct": 87.89843327930849,
+        "min_sep_mean": 3.60567821458634,
+        "min_sep_min": 0.10041174962117769
+      },
+      "full": {
+        "label": "Full pipeline (K=6 + feasibility filter)",
+        "n_samples": 1851,
+        "ade_mean": 7.77288097085493,
+        "fde_mean": 16.87367239452225,
+        "pt_col_pct": 1.8368449486763911,
+        "obb_col_pct": 15.667206915180984,
+        "feasibility_pct": 95.13776337115073,
+        "min_sep_mean": 4.127898405381311,
+        "min_sep_min": 0.10968687881905996
+      }
+    }
+  }
+}

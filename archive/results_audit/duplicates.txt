@@ -1,0 +1,277 @@
+# Duplicate file sets (identical md5). 68 groups.
+# Keep ONE per group (prefer the primary /misc/no_backups/d1551/d1551 copy); ignore the rest.
+
+[3 copies] md5=3a395da6817eb72d25bc5cfbadbb80b0
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_adv_train.pkl
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_adversarial_train.pkl
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/v2_adv_train.pkl
+
+[3 copies] md5=36eea58a0137b6fee84630a7cd1e6ca7
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_adv_val.pkl
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_adversarial_val.pkl
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/v2_adv_val.pkl
+
+[2 copies] md5=b89eb89a0b7d90672b5e61e8afc0057f
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/final_challenger/adv_val.pkl
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_challenger/adv_val.pkl
+
+[2 copies] md5=862e4806ca1ce39bcdd8d4590f1310e0
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/final_challenger/base_with_road.pkl
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_challenger/base_with_road.pkl
+
+[2 copies] md5=4ff43697f1cb97b4feda63e112823958
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/base_with_road.pkl
+    /misc/no_backups/d1551/d1551/data/adversarial_cache/final_nuscenes/base_with_road.pkl
+
+[2 copies] md5=1c0a40dd62b7dffb5f3a39bf42c35a77
+    /misc/no_backups/d1551/d1551/notebooks/01_test_everything.ipynb
+    /usrhomes/d1551/safedag_export/notebooks/01_test_everything.ipynb
+
+[2 copies] md5=0cdb443bdd4e8603359fe4c1d46d5295
+    /misc/no_backups/d1551/d1551/notebooks/02_load_nuscenes.ipynb
+    /usrhomes/d1551/safedag_export/notebooks/02_load_nuscenes.ipynb
+
+[2 copies] md5=273d29ee9a77e29d0d3d6fb7f2c1f775
+    /misc/no_backups/d1551/d1551/notebooks/03_train_baseline.ipynb
+    /usrhomes/d1551/safedag_export/notebooks/03_train_baseline.ipynb
+
+[2 copies] md5=41779e4221e789a944a28c3ebf0c2354
+    /misc/no_backups/d1551/d1551/notebooks/04_train_collision_aware.ipynb
+    /usrhomes/d1551/safedag_export/notebooks/04_train_collision_aware.ipynb
+
+[2 copies] md5=a980ec878e6a521cb349a1061c864a4f
+    /misc/no_backups/d1551/d1551/notebooks/baseline_predictions.png
+    /usrhomes/d1551/safedag_export/notebooks/baseline_predictions.png
+
+[2 copies] md5=02e388a456f191ed4255d2c4b30c9563
+    /misc/no_backups/d1551/d1551/notebooks/baseline_training_curves.png
+    /usrhomes/d1551/safedag_export/notebooks/baseline_training_curves.png
+
+[2 copies] md5=762f6d029b008397cc0bdc3f8cb9488e
+    /misc/no_backups/d1551/d1551/notebooks/collision_aware_training_curves.png
+    /usrhomes/d1551/safedag_export/notebooks/collision_aware_training_curves.png
+
+[2 copies] md5=7246a5db2addd9dfa28f7b13ad69f9be
+    /misc/no_backups/d1551/d1551/notebooks/model_comparison.png
+    /usrhomes/d1551/safedag_export/notebooks/model_comparison.png
+
+[2 copies] md5=8231a2a8d176b7e3e388cb39a5686d88
+    /misc/no_backups/d1551/d1551/notebooks/side_by_side_comparison.png
+    /usrhomes/d1551/safedag_export/notebooks/side_by_side_comparison.png
+
+[2 copies] md5=1158dd7bc0a1a9e3ced9efd9f0a727df
+    /misc/no_backups/d1551/d1551/notebooks/trajectory_samples.png
+    /usrhomes/d1551/safedag_export/notebooks/trajectory_samples.png
+
+[2 copies] md5=bb59714a3761fb906be05a98f4caea95
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_16_crash.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_16_crash.png
+
+[2 copies] md5=fb04bea24fbffdb373e2c83921a13733
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_16_original.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_16_original.png
+
+[2 copies] md5=83eaf779358eee1a6e9ae7ec7fd85bb1
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_16_safe.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_16_safe.png
+
+[2 copies] md5=7e2246ad69e326afeda8e65c9863019c
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_17_crash.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_17_crash.png
+
+[2 copies] md5=a228cbe37edfcf9e7c5b2aca805601a1
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_17_original.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_17_original.png
+
+[2 copies] md5=751c0d283be0c49f237805d7b152ee48
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_17_safe.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_17_safe.png
+
+[2 copies] md5=d760ec717345792fd8180c43908d055c
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_19_crash.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_19_crash.png
+
+[2 copies] md5=10a6a797757a7d1cdd5b2be3b0bb9852
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_19_original.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_19_original.png
+
+[2 copies] md5=f1daa59240e844012bb5e3bb41162751
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_19_safe.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_19_safe.png
+
+[2 copies] md5=16d93fe12280d204d90c8bf06ca11801
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_20_crash.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_20_crash.png
+
+[2 copies] md5=9550d913f9f0e335a85e7c34be51b4f6
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_20_original.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_20_original.png
+
+[2 copies] md5=8b7b618de3a59ce8f9fe84dc996615ba
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_20_safe.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_20_safe.png
+
+[2 copies] md5=e600f2b2c2182e4f13d95fdb0ca3ee71
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_24_crash.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_24_crash.png
+
+[2 copies] md5=853467a75259d557330feec6c2eacbdb
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_24_original.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_24_original.png
+
+[2 copies] md5=a769215aa778200ada111c347d4a181b
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_24_safe.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_24_safe.png
+
+[2 copies] md5=e39fc2ac47fc389712e461301774d57c
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_25_crash.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_25_crash.png
+
+[2 copies] md5=1a8c5ef3788108114ee4fcdcdd73e46c
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_25_original.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_25_original.png
+
+[2 copies] md5=63ab56dcffce8bc73ebdf41a26c7db8d
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_25_safe.png
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_25_safe.png
+
+[2 copies] md5=797f7848cfd26cb6c7a638da4d4c15aa
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes_grid.png
+    /usrhomes/d1551/safedag_export/figures/best_scenes_grid.png
+
+[2 copies] md5=19a8bb745166f810fd879e1726553399
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/pareto_plot_adv.png
+    /usrhomes/d1551/safedag_export/figures/pareto_plot_adv.png
+
+[2 copies] md5=de19a3c1e578160e75c24c43d704fb67
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/pareto_plot_clean.png
+    /usrhomes/d1551/safedag_export/figures/pareto_plot_clean.png
+
+[2 copies] md5=1a0baea6b1ceee44745ef251b359e7ad
+    /misc/no_backups/d1551/d1551/outputs/thesis_figures/pareto_plot_combined.png
+    /usrhomes/d1551/safedag_export/figures/pareto_plot_combined.png
+
+[2 copies] md5=1397d645ad2ccf553e34423abbf00344
+    /misc/no_backups/d1551/d1551/presentation/beamer-template-iss/university-logo.pdf
+    /misc/no_backups/d1551/d1551/thesis/university-logo.pdf
+
+[2 copies] md5=b4116cd9de05b549e77eebc2dda70a06
+    /misc/no_backups/d1551/d1551/results/ablation/ablation_results.json
+    /usrhomes/d1551/safedag_export/results/ablation/ablation_results.json
+
+[2 copies] md5=f6cb1def91a2e218c869d07f326716b8
+    /misc/no_backups/d1551/d1551/results/ablation_results.json
+    /usrhomes/d1551/safedag_export/results/ablation_results.json
+
+[2 copies] md5=74eafc3c5301cc7631e0ada37a054e98
+    /misc/no_backups/d1551/d1551/results/challenger_advnusc_results.json
+    /usrhomes/d1551/safedag_export/results/challenger_advnusc_results.json
+
+[2 copies] md5=724aa10c3028b44f611154877f76e05a
+    /misc/no_backups/d1551/d1551/results/collision_avoidance_results.json
+    /usrhomes/d1551/safedag_export/results/collision_avoidance_results.json
+
+[2 copies] md5=7a21935421ec2f359d4082c238f61c1e
+    /misc/no_backups/d1551/d1551/results/config_experiments.json
+    /usrhomes/d1551/safedag_export/results/config_experiments.json
+
+[2 copies] md5=a159084b1175c84b3c983a7ace733498
+    /misc/no_backups/d1551/d1551/results/eval_mm_CC.json
+    /usrhomes/d1551/safedag_export/results/eval_mm_CC.json
+
+[2 copies] md5=082e461c9feebc14cb8e20e9aae0f080
+    /misc/no_backups/d1551/d1551/results/eval_mm_CN.json
+    /usrhomes/d1551/safedag_export/results/eval_mm_CN.json
+
+[2 copies] md5=65a8cff0437f18dac4d889843209c53f
+    /misc/no_backups/d1551/d1551/results/eval_mm_NC.json
+    /usrhomes/d1551/safedag_export/results/eval_mm_NC.json
+
+[2 copies] md5=c62122c885bb2e02c3a96817016faf3f
+    /misc/no_backups/d1551/d1551/results/eval_mm_NN.json
+    /usrhomes/d1551/safedag_export/results/eval_mm_NN.json
+
+[2 copies] md5=dfa58fae7e19c328e5f2b65f8f041083
+    /misc/no_backups/d1551/d1551/results/evaluation_results.json
+    /usrhomes/d1551/safedag_export/results/evaluation_results.json
+
+[2 copies] md5=a8cbc303a753e0ce4949c5677cacb66c
+    /misc/no_backups/d1551/d1551/results/feasibility_challenger.json
+    /usrhomes/d1551/safedag_export/results/feasibility_challenger.json
+
+[2 copies] md5=70a2cd9a00ed5a107365f7f73350f4e3
+    /misc/no_backups/d1551/d1551/results/feasibility_nuscenes.json
+    /usrhomes/d1551/safedag_export/results/feasibility_nuscenes.json
+
+[2 copies] md5=415fc37a9ae2a8380c6e4415b181b353
+    /misc/no_backups/d1551/d1551/results/final_challenger_comparison.json
+    /usrhomes/d1551/safedag_export/results/final_challenger_comparison.json
+
+[2 copies] md5=da50bf69386bf4ab8838f059b7516229
+    /misc/no_backups/d1551/d1551/results/final_challenger_comparison_v2.json
+    /usrhomes/d1551/safedag_export/results/final_challenger_comparison_v2.json
+
+[2 copies] md5=741f781a533799d2d07755ede7443ca1
+    /misc/no_backups/d1551/d1551/results/final_challenger_comprehensive.json
+    /usrhomes/d1551/safedag_export/results/final_challenger_comprehensive.json
+
+[2 copies] md5=d57475a27a8415a9c39bc8d0c0704305
+    /misc/no_backups/d1551/d1551/results/final_challenger_hard_safety.json
+    /usrhomes/d1551/safedag_export/results/final_challenger_hard_safety.json
+
+[2 copies] md5=b4ea5d7a85c39c20c690e52b6d56ed7c
+    /misc/no_backups/d1551/d1551/results/final_challenger_results.json
+    /usrhomes/d1551/safedag_export/results/final_challenger_results.json
+
+[2 copies] md5=de28ca50e47febd21240c30d23249f19
+    /misc/no_backups/d1551/d1551/results/final_challenger_table.tex
+    /usrhomes/d1551/safedag_export/results/final_challenger_table.tex
+
+[2 copies] md5=e06be7d465077813a224fbd0d737d591
+    /misc/no_backups/d1551/d1551/results/final_mm_challenger_history.json
+    /usrhomes/d1551/safedag_export/results/final_mm_challenger_history.json
+
+[2 copies] md5=2d771a1b09f858312145b40fc2daaec3
+    /misc/no_backups/d1551/d1551/results/final_mm_nuscenes_history.json
+    /usrhomes/d1551/safedag_export/results/final_mm_nuscenes_history.json
+
+[2 copies] md5=e5a6840474b35342c2d620503ce091f8
+    /misc/no_backups/d1551/d1551/results/final_nuscenes_comparison.json
+    /usrhomes/d1551/safedag_export/results/final_nuscenes_comparison.json
+
+[2 copies] md5=84f4e3c7e474bea501a30af47c9deecb
+    /misc/no_backups/d1551/d1551/results/final_nuscenes_comparison_v2.json
+    /usrhomes/d1551/safedag_export/results/final_nuscenes_comparison_v2.json
+
+[2 copies] md5=7b95bce42660b4ac8b9736df3f48d8dd
+    /misc/no_backups/d1551/d1551/results/final_nuscenes_comprehensive.json
+    /usrhomes/d1551/safedag_export/results/final_nuscenes_comprehensive.json
+
+[2 copies] md5=40a0d70c393e6ef124c97ebc2440d89f
+    /misc/no_backups/d1551/d1551/results/final_nuscenes_hard_safety.json
+    /usrhomes/d1551/safedag_export/results/final_nuscenes_hard_safety.json
+
+[2 copies] md5=ace4992080a05bbfa4f83201ddc66a1b
+    /misc/no_backups/d1551/d1551/results/final_nuscenes_results.json
+    /usrhomes/d1551/safedag_export/results/final_nuscenes_results.json
+
+[2 copies] md5=b6ece6b1fd0bda0fb2bc53f5231d1e20
+    /misc/no_backups/d1551/d1551/results/final_nuscenes_table.tex
+    /usrhomes/d1551/safedag_export/results/final_nuscenes_table.tex
+
+[2 copies] md5=96c1cf6e4b1d4a9178c1cdc915a11ee3
+    /misc/no_backups/d1551/d1551/results/final_results.json
+    /usrhomes/d1551/safedag_export/results/final_results.json
+
+[2 copies] md5=326793c2e761377d7540cc87e9868a6d
+    /misc/no_backups/d1551/d1551/results/hard_safety_v2_challenger.json
+    /usrhomes/d1551/safedag_export/results/hard_safety_v2_challenger.json
+
+[2 copies] md5=1c3da5d98ce81069d016d63b6b7d9346
+    /misc/no_backups/d1551/d1551/results/hard_safety_v2_nuscenes.json
+    /usrhomes/d1551/safedag_export/results/hard_safety_v2_nuscenes.json
+
+[2 copies] md5=3a8b88c43ee85894798c43a5a7edb054
+    /misc/no_backups/d1551/d1551/results/nuscenes_results.json
+    /usrhomes/d1551/safedag_export/results/nuscenes_results.json
+

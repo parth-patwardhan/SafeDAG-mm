@@ -1,0 +1,283 @@
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  Kinematic feasibility check (with smoother)
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:── nuScenes feasibility ────────────────────────────────────────────────
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  model loaded, 822,278 parameters
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [1000/14830] 176.9/s  feasible=3.0%  viol_alat=365  viol_yaw=546
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [2000/14830] 185.5/s  feasible=2.9%  viol_alat=746  viol_yaw=1165
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [3000/14830] 188.6/s  feasible=3.3%  viol_alat=1109  viol_yaw=1808
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [4000/14830] 190.1/s  feasible=3.2%  viol_alat=1444  viol_yaw=2529
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [5000/14830] 191.0/s  feasible=3.7%  viol_alat=1718  viol_yaw=3017
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [6000/14830] 191.7/s  feasible=3.5%  viol_alat=2148  viol_yaw=3521
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [7000/14830] 192.1/s  feasible=3.3%  viol_alat=2604  viol_yaw=4105
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [8000/14830] 192.5/s  feasible=3.6%  viol_alat=3033  viol_yaw=4612
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [9000/14830] 192.7/s  feasible=3.5%  viol_alat=3476  viol_yaw=5234
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [10000/14830] 192.9/s  feasible=3.3%  viol_alat=3861  viol_yaw=6054
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [11000/14830] 193.1/s  feasible=3.1%  viol_alat=4169  viol_yaw=6813
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [12000/14830] 193.3/s  feasible=2.9%  viol_alat=4528  viol_yaw=7515
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [13000/14830] 193.4/s  feasible=2.9%  viol_alat=4778  viol_yaw=8215
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [14000/14830] 193.5/s  feasible=2.9%  viol_alat=5171  viol_yaw=8804
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=2.88%  a_lon viol=38.0%  a_lat viol=36.9%  yaw viol=63.0%  jerk viol=86.0%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [1000/14830] 104.4/s  feasible=17.6%  viol_alat=262  viol_yaw=484
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [2000/14830] 114.4/s  feasible=17.9%  viol_alat=494  viol_yaw=1006
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [3000/14830] 113.2/s  feasible=19.8%  viol_alat=748  viol_yaw=1548
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [4000/14830] 109.4/s  feasible=20.2%  viol_alat=1048  viol_yaw=2147
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [5000/14830] 111.6/s  feasible=20.9%  viol_alat=1201  viol_yaw=2594
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [6000/14830] 113.5/s  feasible=21.1%  viol_alat=1440  viol_yaw=2971
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [7000/14830] 116.1/s  feasible=20.7%  viol_alat=1740  viol_yaw=3493
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [8000/14830] 116.9/s  feasible=21.4%  viol_alat=2003  viol_yaw=3900
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [9000/14830] 115.9/s  feasible=21.1%  viol_alat=2296  viol_yaw=4412
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [10000/14830] 115.1/s  feasible=20.3%  viol_alat=2583  viol_yaw=5110
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [11000/14830] 110.1/s  feasible=20.2%  viol_alat=2900  viol_yaw=5708
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [12000/14830] 109.2/s  feasible=20.1%  viol_alat=3200  viol_yaw=6298
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [13000/14830] 109.1/s  feasible=19.6%  viol_alat=3351  viol_yaw=6919
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [14000/14830] 108.8/s  feasible=19.8%  viol_alat=3669  viol_yaw=7423
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=19.42%  a_lon viol=18.7%  a_lat viol=26.4%  yaw viol=53.3%  jerk viol=51.9%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [1000/14830] 102.5/s  feasible=94.9%  viol_alat=50  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [2000/14830] 111.7/s  feasible=96.0%  viol_alat=79  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [3000/14830] 110.4/s  feasible=97.0%  viol_alat=90  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [4000/14830] 106.7/s  feasible=97.4%  viol_alat=105  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [5000/14830] 108.7/s  feasible=97.5%  viol_alat=125  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [6000/14830] 110.5/s  feasible=97.5%  viol_alat=148  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [7000/14830] 112.9/s  feasible=97.7%  viol_alat=161  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [8000/14830] 113.6/s  feasible=97.6%  viol_alat=187  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [9000/14830] 112.7/s  feasible=97.6%  viol_alat=212  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [10000/14830] 111.9/s  feasible=97.7%  viol_alat=228  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [11000/14830] 107.1/s  feasible=97.7%  viol_alat=247  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [12000/14830] 106.2/s  feasible=97.6%  viol_alat=291  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [13000/14830] 106.1/s  feasible=97.6%  viol_alat=310  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [14000/14830] 105.8/s  feasible=97.6%  viol_alat=337  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=97.61%  a_lon viol=0.0%  a_lat viol=2.4%  yaw viol=0.0%  jerk viol=0.0%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:split                                  n    feas%   a_lon%   a_lat%    yaw%   jerk%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:Results: /no_backups/d1551/d1551/results/feasibility_nuscenes.json
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:── Challenger feasibility ──────────────────────────────────────────────
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  model loaded, 822,278 parameters
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [1000/3151] 190.3/s  feasible=13.7%  viol_alat=322  viol_yaw=804
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [2000/3151] 191.7/s  feasible=12.6%  viol_alat=746  viol_yaw=1542
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [3000/3151] 192.2/s  feasible=15.2%  viol_alat=1041  viol_yaw=2308
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=14.69%  a_lon viol=31.5%  a_lat viol=34.1%  yaw viol=77.8%  jerk viol=33.2%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [1000/3151] 115.5/s  feasible=13.4%  viol_alat=395  viol_yaw=803
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [2000/3151] 114.8/s  feasible=13.0%  viol_alat=882  viol_yaw=1571
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [3000/3151] 114.9/s  feasible=14.7%  viol_alat=1254  viol_yaw=2356
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=14.09%  a_lon viol=27.4%  a_lat viol=41.2%  yaw viol=79.4%  jerk viol=38.3%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [1000/3151] 110.8/s  feasible=91.4%  viol_alat=86  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [2000/3151] 110.9/s  feasible=89.5%  viol_alat=208  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  [3000/3151] 111.3/s  feasible=90.3%  viol_alat=290  viol_yaw=0
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=90.10%  a_lon viol=0.0%  a_lat viol=9.9%  yaw viol=0.0%  jerk viol=0.0%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=28.37%  a_lon viol=27.3%  a_lat viol=34.4%  yaw viol=70.5%  jerk viol=32.2%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=12.20%  a_lon viol=35.2%  a_lat viol=61.3%  yaw viol=85.3%  jerk viol=52.1%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:  -> feasible=85.10%  a_lon viol=0.0%  a_lat viol=14.9%  yaw viol=0.0%  jerk viol=0.0%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:split                                  n    feas%   a_lon%   a_lat%    yaw%   jerk%
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:Results: /no_backups/d1551/d1551/results/feasibility_challenger.json
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:    /no_backups/d1551/d1551/results/feasibility_nuscenes.json
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out:    /no_backups/d1551/d1551/results/feasibility_challenger.json
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out:STEP 4: Training (early stopping on val min-K ADE)...
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out:  SafeDAG-MM done. Best val min-K ADE: 3.6036m
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out:Best min-K ADE: 3.6036m
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out:STEP 4: Training (early stopping on val min-K ADE)...
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out:  SafeDAG-MM done. Best val min-K ADE: 6.5148m
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out:Best min-K ADE: 6.5148m
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out:-rw-r--r-- 1 d1551 stud 18224713 May 22 13:47 base_with_road.pkl
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [320] 10.6/s  chosen_ADE=5.793m  chosen_feas=100.0%  chosen_obb_col=3.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [640] 12.3/s  chosen_ADE=5.563m  chosen_feas=100.0%  chosen_obb_col=2.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [960] 12.0/s  chosen_ADE=5.428m  chosen_feas=99.8%  chosen_obb_col=2.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1280] 12.4/s  chosen_ADE=5.409m  chosen_feas=99.8%  chosen_obb_col=2.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1600] 12.3/s  chosen_ADE=5.474m  chosen_feas=99.8%  chosen_obb_col=2.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1920] 12.1/s  chosen_ADE=5.469m  chosen_feas=99.7%  chosen_obb_col=2.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [2240] 11.6/s  chosen_ADE=5.486m  chosen_feas=99.6%  chosen_obb_col=3.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [2560] 11.6/s  chosen_ADE=5.435m  chosen_feas=99.6%  chosen_obb_col=3.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [2880] 11.6/s  chosen_ADE=5.493m  chosen_feas=99.6%  chosen_obb_col=3.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [3200] 11.6/s  chosen_ADE=5.462m  chosen_feas=99.6%  chosen_obb_col=3.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [3520] 11.7/s  chosen_ADE=5.406m  chosen_feas=99.6%  chosen_obb_col=3.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [3840] 12.0/s  chosen_ADE=5.367m  chosen_feas=99.7%  chosen_obb_col=3.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [4160] 11.9/s  chosen_ADE=5.354m  chosen_feas=99.7%  chosen_obb_col=3.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [4480] 12.0/s  chosen_ADE=5.313m  chosen_feas=99.7%  chosen_obb_col=3.3%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [4800] 11.8/s  chosen_ADE=5.334m  chosen_feas=99.6%  chosen_obb_col=3.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [5120] 11.6/s  chosen_ADE=5.334m  chosen_feas=99.7%  chosen_obb_col=3.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [5440] 11.7/s  chosen_ADE=5.278m  chosen_feas=99.7%  chosen_obb_col=3.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [5760] 11.6/s  chosen_ADE=5.291m  chosen_feas=99.7%  chosen_obb_col=3.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [6080] 11.6/s  chosen_ADE=5.279m  chosen_feas=99.7%  chosen_obb_col=3.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [6400] 11.3/s  chosen_ADE=5.334m  chosen_feas=99.6%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [6720] 11.3/s  chosen_ADE=5.308m  chosen_feas=99.6%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [7040] 11.3/s  chosen_ADE=5.269m  chosen_feas=99.6%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [7360] 11.2/s  chosen_ADE=5.300m  chosen_feas=99.6%  chosen_obb_col=4.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [7680] 11.3/s  chosen_ADE=5.269m  chosen_feas=99.6%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8000] 11.3/s  chosen_ADE=5.296m  chosen_feas=99.7%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8320] 11.3/s  chosen_ADE=5.298m  chosen_feas=99.7%  chosen_obb_col=4.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8640] 11.4/s  chosen_ADE=5.298m  chosen_feas=99.6%  chosen_obb_col=4.3%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8960] 11.5/s  chosen_ADE=5.359m  chosen_feas=99.7%  chosen_obb_col=4.3%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [9254] 11.4/s  chosen_ADE=5.441m  chosen_feas=99.6%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=5.441m  FDE=12.373m  point_col=0.28%  obb_col=4.46%  feas=99.60%  min_sep_min=1.57m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=1.311m  top1 ADE=3.248m  any_safe=99.7%  any_feas=99.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [320] 9.7/s  chosen_ADE=7.087m  chosen_feas=96.2%  chosen_obb_col=18.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [640] 9.1/s  chosen_ADE=7.254m  chosen_feas=97.5%  chosen_obb_col=16.2%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [960] 8.9/s  chosen_ADE=7.276m  chosen_feas=96.6%  chosen_obb_col=16.1%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1280] 9.0/s  chosen_ADE=7.444m  chosen_feas=96.6%  chosen_obb_col=17.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1600] 9.4/s  chosen_ADE=7.759m  chosen_feas=96.5%  chosen_obb_col=17.2%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=7.945m  FDE=17.889m  point_col=1.35%  obb_col=18.75%  feas=96.11%  min_sep_min=0.90m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=2.307m  top1 ADE=4.162m  any_safe=98.6%  any_feas=99.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:split               n   ADEsel   FDEsel    pt%   obb%   feas%   minsep  anysafe%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [320] 11.9/s  chosen_ADE=5.042m  chosen_feas=100.0%  chosen_obb_col=3.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [640] 12.0/s  chosen_ADE=5.003m  chosen_feas=100.0%  chosen_obb_col=2.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [960] 11.8/s  chosen_ADE=5.008m  chosen_feas=100.0%  chosen_obb_col=3.2%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1280] 11.5/s  chosen_ADE=4.909m  chosen_feas=99.9%  chosen_obb_col=4.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1591] 11.0/s  chosen_ADE=4.813m  chosen_feas=99.6%  chosen_obb_col=5.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=4.813m  FDE=10.906m  point_col=0.38%  obb_col=5.59%  feas=99.62%  min_sep_min=2.02m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=1.320m  top1 ADE=3.407m  any_safe=99.6%  any_feas=100.0%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [319] 8.1/s  chosen_ADE=7.166m  chosen_feas=95.9%  chosen_obb_col=23.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=7.166m  FDE=16.431m  point_col=3.13%  obb_col=23.51%  feas=95.92%  min_sep_min=1.62m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=1.145m  top1 ADE=3.155m  any_safe=96.9%  any_feas=100.0%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:split               n   ADEsel   FDEsel    pt%   obb%   feas%   minsep  anysafe%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [320] 11.8/s  chosen_ADE=4.595m  chosen_feas=99.1%  chosen_obb_col=3.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [640] 12.0/s  chosen_ADE=4.775m  chosen_feas=99.5%  chosen_obb_col=3.1%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [960] 12.0/s  chosen_ADE=4.611m  chosen_feas=99.6%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1280] 11.6/s  chosen_ADE=4.591m  chosen_feas=99.7%  chosen_obb_col=6.0%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1591] 11.3/s  chosen_ADE=4.744m  chosen_feas=99.7%  chosen_obb_col=7.2%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=4.744m  FDE=10.414m  point_col=0.38%  obb_col=7.17%  feas=99.69%  min_sep_min=1.99m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=1.068m  top1 ADE=3.508m  any_safe=99.6%  any_feas=100.0%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [319] 8.7/s  chosen_ADE=7.069m  chosen_feas=97.2%  chosen_obb_col=22.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=7.069m  FDE=15.861m  point_col=0.94%  obb_col=22.57%  feas=97.18%  min_sep_min=1.89m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=1.792m  top1 ADE=4.677m  any_safe=99.1%  any_feas=99.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:split               n   ADEsel   FDEsel    pt%   obb%   feas%   minsep  anysafe%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [320] 14.8/s  chosen_ADE=9.436m  chosen_feas=99.4%  chosen_obb_col=6.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [640] 14.9/s  chosen_ADE=10.253m  chosen_feas=99.7%  chosen_obb_col=5.3%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [960] 13.7/s  chosen_ADE=8.889m  chosen_feas=99.8%  chosen_obb_col=4.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1280] 13.6/s  chosen_ADE=8.651m  chosen_feas=99.8%  chosen_obb_col=4.1%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1600] 13.3/s  chosen_ADE=8.364m  chosen_feas=99.8%  chosen_obb_col=3.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1920] 12.9/s  chosen_ADE=8.056m  chosen_feas=99.8%  chosen_obb_col=4.1%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [2240] 12.4/s  chosen_ADE=7.787m  chosen_feas=99.7%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [2560] 12.3/s  chosen_ADE=7.693m  chosen_feas=99.7%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [2880] 12.2/s  chosen_ADE=7.719m  chosen_feas=99.8%  chosen_obb_col=4.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [3200] 12.2/s  chosen_ADE=7.713m  chosen_feas=99.7%  chosen_obb_col=4.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [3520] 12.3/s  chosen_ADE=7.625m  chosen_feas=99.7%  chosen_obb_col=4.9%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [3840] 12.5/s  chosen_ADE=7.542m  chosen_feas=99.7%  chosen_obb_col=4.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [4160] 12.4/s  chosen_ADE=7.410m  chosen_feas=99.7%  chosen_obb_col=4.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [4480] 12.5/s  chosen_ADE=7.261m  chosen_feas=99.8%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [4800] 12.2/s  chosen_ADE=7.216m  chosen_feas=99.8%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [5120] 12.1/s  chosen_ADE=7.147m  chosen_feas=99.8%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [5440] 12.1/s  chosen_ADE=7.073m  chosen_feas=99.8%  chosen_obb_col=4.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [5760] 12.1/s  chosen_ADE=7.049m  chosen_feas=99.8%  chosen_obb_col=4.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [6080] 12.0/s  chosen_ADE=7.024m  chosen_feas=99.8%  chosen_obb_col=4.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [6400] 11.7/s  chosen_ADE=6.992m  chosen_feas=99.8%  chosen_obb_col=4.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [6720] 11.7/s  chosen_ADE=6.939m  chosen_feas=99.7%  chosen_obb_col=4.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [7040] 11.7/s  chosen_ADE=6.886m  chosen_feas=99.7%  chosen_obb_col=4.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [7360] 11.6/s  chosen_ADE=6.852m  chosen_feas=99.7%  chosen_obb_col=4.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [7680] 11.6/s  chosen_ADE=6.771m  chosen_feas=99.7%  chosen_obb_col=4.7%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8000] 11.7/s  chosen_ADE=6.755m  chosen_feas=99.7%  chosen_obb_col=4.6%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8320] 11.7/s  chosen_ADE=6.728m  chosen_feas=99.7%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8640] 11.8/s  chosen_ADE=6.764m  chosen_feas=99.7%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [8960] 11.9/s  chosen_ADE=6.796m  chosen_feas=99.7%  chosen_obb_col=4.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [9254] 11.8/s  chosen_ADE=6.861m  chosen_feas=99.7%  chosen_obb_col=4.5%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=6.861m  FDE=15.040m  point_col=0.17%  obb_col=4.45%  feas=99.72%  min_sep_min=1.54m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=3.591m  top1 ADE=5.898m  any_safe=99.8%  any_feas=100.0%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [320] 9.7/s  chosen_ADE=7.222m  chosen_feas=96.6%  chosen_obb_col=16.2%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [640] 9.4/s  chosen_ADE=7.649m  chosen_feas=96.1%  chosen_obb_col=14.4%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [960] 9.2/s  chosen_ADE=7.648m  chosen_feas=95.8%  chosen_obb_col=16.1%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1280] 9.5/s  chosen_ADE=7.953m  chosen_feas=95.6%  chosen_obb_col=15.2%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  [1600] 9.9/s  chosen_ADE=8.146m  chosen_feas=95.1%  chosen_obb_col=15.3%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:  -> chosen ADE=8.422m  FDE=18.367m  point_col=1.84%  obb_col=15.67%  feas=95.14%  min_sep_min=0.61m
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:     minK ADE=3.575m  top1 ADE=6.060m  any_safe=98.2%  any_feas=98.8%
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out:split               n   ADEsel   FDEsel    pt%   obb%   feas%   minsep  anysafe%
+/misc/no_backups/d1551/d1551/logs/41_train_207076.out:STEP 4: Training (early stopping on val min-K ADE)...
+/misc/no_backups/d1551/d1551/logs/41_train_207076.out:  SafeDAG-MM done. Best val min-K ADE: 2.3232m
+/misc/no_backups/d1551/d1551/logs/41_train_207076.out:Best min-K ADE: 2.3232m
+/misc/no_backups/d1551/d1551/logs/41_train_207076.out:STEP 4: Training (early stopping on val min-K ADE)...
+/misc/no_backups/d1551/d1551/logs/41_train_207076.out:  SafeDAG-MM done. Best val min-K ADE: 1.8199m
+/misc/no_backups/d1551/d1551/logs/41_train_207076.out:Best min-K ADE: 1.8199m
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 3.25m  col=26.44%  obb=55.12%  feas=86.89%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 3.25m  col=26.44%  obb=55.12%  feas=86.89%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 3.54m  col= 1.37%  obb=17.48%  feas=72.87%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 4.01m  col= 5.48%  obb=18.13%  feas=98.28%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 5.44m  col= 0.28%  obb= 4.46%  feas=99.60%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 4.16m  col=76.77%  obb=87.52%  feas=83.36%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 4.16m  col=76.77%  obb=87.52%  feas=83.36%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 4.65m  col= 6.16%  obb=60.13%  feas=18.80%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 6.10m  col=28.85%  obb=59.00%  feas=88.38%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 7.94m  col= 1.35%  obb=18.75%  feas=96.11%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 3.41m  col=28.66%  obb=63.54%  feas=88.12%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 3.41m  col=28.66%  obb=63.54%  feas=88.12%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 3.58m  col= 1.26%  obb=19.74%  feas=68.95%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 3.99m  col= 6.16%  obb=22.50%  feas=98.18%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 4.81m  col= 0.38%  obb= 5.59%  feas=99.62%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 3.16m  col=93.73%  obb=97.18%  feas=89.03%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 3.16m  col=93.73%  obb=97.18%  feas=89.03%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 3.71m  col= 2.19%  obb=63.32%  feas=12.85%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 5.44m  col=28.21%  obb=61.13%  feas=85.27%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 7.17m  col= 3.13%  obb=23.51%  feas=95.92%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 3.51m  col=27.22%  obb=62.16%  feas=66.12%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 3.51m  col=27.22%  obb=62.16%  feas=66.12%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 3.66m  col= 0.25%  obb=19.30%  feas=65.56%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 4.10m  col= 6.41%  obb=21.94%  feas=98.37%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 4.74m  col= 0.38%  obb= 7.17%  feas=99.69%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 4.68m  col=68.97%  obb=86.21%  feas=69.28%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 4.68m  col=68.97%  obb=86.21%  feas=69.28%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 5.06m  col= 2.19%  obb=51.72%  feas=17.87%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 6.24m  col=20.69%  obb=52.66%  feas=91.22%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 7.07m  col= 0.94%  obb=22.57%  feas=97.18%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 5.90m  col=29.26%  obb=59.40%  feas=55.96%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 5.90m  col=29.26%  obb=59.40%  feas=55.96%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 6.11m  col= 1.17%  obb=19.70%  feas=54.91%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 6.41m  col= 6.20%  obb=20.55%  feas=97.44%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 6.86m  col= 0.17%  obb= 4.45%  feas=99.72%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Model only (top-1 by confidence)               ADE= 6.06m  col=67.59%  obb=81.20%  feas=59.43%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Soft safety loss (training-time)             ADE= 6.06m  col=67.59%  obb=81.20%  feas=59.43%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + OBB hard projection                          ADE= 6.41m  col= 3.40%  obb=48.51%  feas=21.34%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    + Kinematic smoother                           ADE= 7.71m  col=21.72%  obb=50.03%  feas=87.90%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:    Full pipeline (K=6 + feasibility filter)       ADE= 8.42m  col= 1.84%  obb=15.67%  feas=95.14%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:Variant                                           ADE     FDE  pt-col%    obb%   feas%
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out:Full pipeline (K=6 + feasibility filter)        6.56m  14.66m    1.06%  12.77%  97.87%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  Kinematic feasibility check
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:── nuScenes feasibility ────────────────────────────────────────────────
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  model loaded, 822,278 parameters
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [1000/14830] 176.1/s  feasible=3.0%  viol_alat=365  viol_yaw=546
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [2000/14830] 184.0/s  feasible=2.9%  viol_alat=746  viol_yaw=1165
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [3000/14830] 186.7/s  feasible=3.3%  viol_alat=1109  viol_yaw=1808
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [4000/14830] 188.1/s  feasible=3.2%  viol_alat=1444  viol_yaw=2529
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [5000/14830] 188.9/s  feasible=3.7%  viol_alat=1718  viol_yaw=3017
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [6000/14830] 189.5/s  feasible=3.5%  viol_alat=2148  viol_yaw=3521
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [7000/14830] 189.8/s  feasible=3.3%  viol_alat=2604  viol_yaw=4105
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [8000/14830] 190.1/s  feasible=3.6%  viol_alat=3033  viol_yaw=4612
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [9000/14830] 190.3/s  feasible=3.5%  viol_alat=3476  viol_yaw=5234
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [10000/14830] 190.5/s  feasible=3.3%  viol_alat=3861  viol_yaw=6054
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [11000/14830] 190.7/s  feasible=3.1%  viol_alat=4169  viol_yaw=6813
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [12000/14830] 190.8/s  feasible=2.9%  viol_alat=4528  viol_yaw=7515
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [13000/14830] 190.9/s  feasible=2.9%  viol_alat=4778  viol_yaw=8215
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [14000/14830] 191.0/s  feasible=2.9%  viol_alat=5171  viol_yaw=8804
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=2.88%  a_lon viol=38.0%  a_lat viol=36.9%  yaw viol=63.0%  jerk viol=86.0%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [1000/14830] 106.9/s  feasible=17.6%  viol_alat=262  viol_yaw=484
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [2000/14830] 115.9/s  feasible=17.9%  viol_alat=494  viol_yaw=1006
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [3000/14830] 114.6/s  feasible=19.8%  viol_alat=748  viol_yaw=1548
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [4000/14830] 110.8/s  feasible=20.2%  viol_alat=1048  viol_yaw=2147
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [5000/14830] 112.8/s  feasible=20.9%  viol_alat=1201  viol_yaw=2594
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [6000/14830] 114.5/s  feasible=21.1%  viol_alat=1440  viol_yaw=2971
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [7000/14830] 117.0/s  feasible=20.7%  viol_alat=1740  viol_yaw=3493
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [8000/14830] 117.7/s  feasible=21.4%  viol_alat=2003  viol_yaw=3900
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [9000/14830] 116.7/s  feasible=21.1%  viol_alat=2296  viol_yaw=4412
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [10000/14830] 115.9/s  feasible=20.3%  viol_alat=2583  viol_yaw=5110
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [11000/14830] 110.9/s  feasible=20.2%  viol_alat=2900  viol_yaw=5708
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [12000/14830] 110.0/s  feasible=20.1%  viol_alat=3200  viol_yaw=6298
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [13000/14830] 109.9/s  feasible=19.6%  viol_alat=3351  viol_yaw=6919
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [14000/14830] 109.5/s  feasible=19.8%  viol_alat=3669  viol_yaw=7423
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=19.42%  a_lon viol=18.7%  a_lat viol=26.4%  yaw viol=53.3%  jerk viol=51.9%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [1000/2966] 190.8/s  feasible=1.8%  viol_alat=251  viol_yaw=696
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [2000/2966] 191.1/s  feasible=2.5%  viol_alat=612  viol_yaw=1323
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=2.53%  a_lon viol=34.7%  a_lat viol=32.5%  yaw viol=64.5%  jerk viol=86.1%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [1000/2966] 55.7/s  feasible=3.8%  viol_alat=756  viol_yaw=773
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [2000/2966] 61.6/s  feasible=5.0%  viol_alat=1486  viol_yaw=1504
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=5.09%  a_lon viol=57.5%  a_lat viol=70.5%  yaw viol=72.0%  jerk viol=86.1%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:split                                  n    feas%   a_lon%   a_lat%    yaw%   jerk%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:Results: /no_backups/d1551/d1551/results/feasibility_nuscenes.json
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:── Challenger feasibility ──────────────────────────────────────────────
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  model loaded, 822,278 parameters
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [1000/3151] 196.4/s  feasible=13.7%  viol_alat=322  viol_yaw=804
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [2000/3151] 197.7/s  feasible=12.6%  viol_alat=746  viol_yaw=1542
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [3000/3151] 198.2/s  feasible=15.2%  viol_alat=1041  viol_yaw=2308
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=14.69%  a_lon viol=31.5%  a_lat viol=34.1%  yaw viol=77.8%  jerk viol=33.2%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [1000/3151] 118.7/s  feasible=13.4%  viol_alat=395  viol_yaw=803
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [2000/3151] 117.9/s  feasible=13.0%  viol_alat=882  viol_yaw=1571
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  [3000/3151] 118.0/s  feasible=14.7%  viol_alat=1254  viol_yaw=2356
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=14.09%  a_lon viol=27.4%  a_lat viol=41.2%  yaw viol=79.4%  jerk viol=38.3%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=28.37%  a_lon viol=27.3%  a_lat viol=34.4%  yaw viol=70.5%  jerk viol=32.2%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:  -> feasible=12.20%  a_lon viol=35.2%  a_lat viol=61.3%  yaw viol=85.3%  jerk viol=52.1%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:split                                  n    feas%   a_lon%   a_lat%    yaw%   jerk%
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:Results: /no_backups/d1551/d1551/results/feasibility_challenger.json
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:    /no_backups/d1551/d1551/results/feasibility_nuscenes.json
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out:    /no_backups/d1551/d1551/results/feasibility_challenger.json

@@ -1,0 +1,462 @@
+path,size_bytes,mtime,category,classification,params_or_na,ade_clean,col_pt_clean,feas_clean,maps_to_artifact,note
+/misc/no_backups/d1551/d1551/checkpoints/final_mm_challenger/safedag_mm.pt,3674037,2026-05-23 12:01,Checkpoint,THESIS-GRADE,"913,413",na,na,na,"SafeDAG-MM weights (913,413 ~913K, K=6)",THE thesis model
+/misc/no_backups/d1551/d1551/checkpoints/final_mm_nuscenes/safedag_mm.pt,3674037,2026-05-23 11:55,Checkpoint,THESIS-GRADE,"913,413",na,na,na,"SafeDAG-MM weights (913,413 ~913K, K=6)",THE thesis model
+/misc/no_backups/d1551/d1551/results/ablation/ablation_results.json,16549,2026-05-27 11:31,Metrics JSON,THESIS-GRADE,na,na,na,na,Table 6.1 ablation (8-cond),SafeDAG-MM pipeline ablation
+/misc/no_backups/d1551/d1551/results/ablation/ablation_table.tex,4048,2026-05-27 11:31,LaTeX table,THESIS-GRADE,na,na,na,na,Table 6.1 ablation (rendered),SafeDAG-MM
+/misc/no_backups/d1551/d1551/results/eval_mm_CC.json,1838,2026-05-23 12:56,Metrics JSON,THESIS-GRADE,na,4.744,0.377,99.686,Table 5.2 cross-dataset Chl->Chl,SafeDAG-MM
+/misc/no_backups/d1551/d1551/results/eval_mm_CN.json,1847,2026-05-23 13:12,Metrics JSON,THESIS-GRADE,na,6.861,0.173,99.719,Table 5.2 cross-dataset Chl->nuS,SafeDAG-MM
+/misc/no_backups/d1551/d1551/results/eval_mm_NC.json,1825,2026-05-23 12:53,Metrics JSON,THESIS-GRADE,na,4.813,0.377,99.623,Table 5.2 cross-dataset nuS->Chl,SafeDAG-MM
+/misc/no_backups/d1551/d1551/results/eval_mm_NN.json,1840,2026-05-23 12:49,Metrics JSON,THESIS-GRADE,na,5.441,0.281,99.6,Table 5.1 master benchmark (clean+adv),SafeDAG-MM nuS->nuS
+/misc/no_backups/d1551/d1551/results/eval_mm_nuscenes_latency.json,2392,2026-06-15 12:39,Metrics JSON,THESIS-GRADE,na,4.404,0.0,100.0,Table 5.3 latency (89ms),SafeDAG-MM latency subset
+/misc/no_backups/d1551/d1551/results/hard_safety_v2_challenger.json,2408,2026-05-15 11:21,Metrics JSON,THESIS-GRADE,na,na,na,na,OBB hard-safety analysis (Ch.6),MM-era config/splits
+/misc/no_backups/d1551/d1551/results/hard_safety_v2_nuscenes.json,1413,2026-05-15 11:20,Metrics JSON,THESIS-GRADE,na,na,na,na,OBB hard-safety analysis (Ch.6),MM-era config/splits
+/usrhomes/d1551/safedag_export/results/ablation/ablation_results.json,16549,2026-06-01 11:39,Metrics JSON,THESIS-GRADE,na,na,na,na,Table 6.1 ablation (8-cond),SafeDAG-MM pipeline ablation
+/usrhomes/d1551/safedag_export/results/eval_mm_CC.json,1838,2026-06-01 11:39,Metrics JSON,THESIS-GRADE,na,4.744,0.377,99.686,Table 5.2 cross-dataset Chl->Chl,SafeDAG-MM
+/usrhomes/d1551/safedag_export/results/eval_mm_CN.json,1847,2026-06-01 11:39,Metrics JSON,THESIS-GRADE,na,6.861,0.173,99.719,Table 5.2 cross-dataset Chl->nuS,SafeDAG-MM
+/usrhomes/d1551/safedag_export/results/eval_mm_NC.json,1825,2026-06-01 11:39,Metrics JSON,THESIS-GRADE,na,4.813,0.377,99.623,Table 5.2 cross-dataset nuS->Chl,SafeDAG-MM
+/usrhomes/d1551/safedag_export/results/eval_mm_NN.json,1840,2026-06-01 11:39,Metrics JSON,THESIS-GRADE,na,5.441,0.281,99.6,Table 5.1 master benchmark (clean+adv),SafeDAG-MM nuS->nuS
+/usrhomes/d1551/safedag_export/results/hard_safety_v2_challenger.json,2408,2026-06-01 11:39,Metrics JSON,THESIS-GRADE,na,na,na,na,OBB hard-safety analysis (Ch.6),MM-era config/splits
+/usrhomes/d1551/safedag_export/results/hard_safety_v2_nuscenes.json,1413,2026-06-01 11:39,Metrics JSON,THESIS-GRADE,na,na,na,na,OBB hard-safety analysis (Ch.6),MM-era config/splits
+/misc/no_backups/d1551/d1551/.claude/settings.local.json,1988,2026-06-02 19:00,Config,SUPPORT,na,na,na,na,claude settings,not a result
+/misc/no_backups/d1551/d1551/Collision_Aware_Thesis_Progress_Report.pdf,1136782,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/misc/no_backups/d1551/d1551/checkpoints/challenger_advnusc/Baseline_LSTM.pt,1639517,2026-03-14 12:45,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/configs/baseline_adv_only.pt,1635405,2026-04-12 14:48,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/configs/calstm_adv_only.pt,2833118,2026-04-12 14:58,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/configs/qcnet_adv_only.pt,4071794,2026-04-12 15:21,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/configs/trajectronpp_adv_only.pt,2029569,2026-04-12 15:12,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final/baseline.pt,1635297,2026-03-23 15:58,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final/calstm.pt,2832033,2026-03-23 16:02,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger/baseline.pt,1635297,2026-03-24 14:15,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger/calstm.pt,2832033,2026-03-24 14:20,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/baseline.pt,1637633,2026-03-30 12:31,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/baseline_seed42.pt,1637815,2026-03-30 12:25,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/baseline_seed43.pt,1637815,2026-03-30 12:28,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/baseline_seed44.pt,1637815,2026-03-30 12:31,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/calstm.pt,2833677,2026-03-30 12:43,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/calstm_seed42.pt,2836211,2026-03-30 12:35,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/calstm_seed43.pt,2836211,2026-03-30 12:39,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/calstm_seed44.pt,2836211,2026-03-30 12:43,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/qcnet.pt,4059011,2026-03-30 13:27,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/qcnet_seed42.pt,4067281,2026-03-30 13:14,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/qcnet_seed43.pt,4067281,2026-03-30 13:20,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/qcnet_seed44.pt,4067281,2026-03-30 13:26,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/trajectronpp.pt,2030685,2026-03-30 13:08,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/trajectronpp_seed42.pt,2031049,2026-03-30 12:51,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/trajectronpp_seed43.pt,2031049,2026-03-30 12:59,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/trajectronpp_seed44.pt,2031049,2026-03-30 13:08,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes/baseline.pt,1635297,2026-03-24 17:40,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes/calstm.pt,2832033,2026-03-24 17:53,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/baseline.pt,1637633,2026-03-30 14:32,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/baseline_seed42.pt,1637815,2026-03-30 13:58,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/baseline_seed43.pt,1637815,2026-03-30 14:16,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/baseline_seed44.pt,1637815,2026-03-30 14:32,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/calstm.pt,2833677,2026-03-30 15:33,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/calstm_seed42.pt,2836211,2026-03-30 14:52,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/calstm_seed43.pt,2836211,2026-03-30 15:12,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/calstm_seed44.pt,2836211,2026-03-30 15:33,Checkpoint,SUPPORT,"706,242",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/qcnet.pt,4059011,2026-03-30 19:39,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/qcnet_seed42.pt,4067281,2026-03-30 19:05,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/qcnet_seed43.pt,4067281,2026-03-30 19:22,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/qcnet_seed44.pt,4067281,2026-03-30 19:39,Checkpoint,SUPPORT,"1,007,443",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/trajectronpp.pt,2030685,2026-03-30 18:47,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/trajectronpp_seed42.pt,2031049,2026-03-30 17:59,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/trajectronpp_seed43.pt,2031049,2026-03-30 18:23,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/trajectronpp_seed44.pt,2031049,2026-03-30 18:47,Checkpoint,SUPPORT,"504,099",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/Baseline_LSTM.pt,1639517,2026-03-14 15:15,Checkpoint,SUPPORT,"407,746",na,na,na,baseline weights (model-independent),
+/misc/no_backups/d1551/d1551/checkpoints/test_synthetic/config.json,510,2026-03-12 15:06,Config,SUPPORT,na,na,na,na,synthetic test config,test_synthetic
+/misc/no_backups/d1551/d1551/checkpoints/test_synthetic/training_curves.png,77591,2026-03-12 15:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_challenger/adv_train.pkl,2618284,2026-03-24 13:53,Cache,SUPPORT,na,na,na,na,final (LSTM-era) cache,
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_challenger/adv_val.pkl,656738,2026-03-24 14:11,Cache,SUPPORT,na,na,na,na,final (LSTM-era) cache,
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_challenger/base_with_road.pkl,3133360,2026-03-24 13:04,Cache,SUPPORT,na,na,na,na,final (LSTM-era) cache,
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_challenger/adv_train.pkl,2618284,2026-05-22 20:15,Cache,SUPPORT,na,na,na,na,SafeDAG-MM eval cache (6-tuple+road),feeds eval_mm_*
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_challenger/adv_val.pkl,656738,2026-05-22 20:33,Cache,SUPPORT,na,na,na,na,SafeDAG-MM eval cache (6-tuple+road),feeds eval_mm_*
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_challenger/base_with_road.pkl,3133360,2026-05-22 19:27,Cache,SUPPORT,na,na,na,na,SafeDAG-MM eval cache (6-tuple+road),feeds eval_mm_*
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/adv_train.pkl,15237622,2026-05-22 18:18,Cache,SUPPORT,na,na,na,na,SafeDAG-MM eval cache (6-tuple+road),feeds eval_mm_*
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/adv_val.pkl,3810028,2026-05-22 19:20,Cache,SUPPORT,na,na,na,na,SafeDAG-MM eval cache (6-tuple+road),feeds eval_mm_*
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/base_with_road.pkl,18224713,2026-05-22 13:47,Cache,SUPPORT,na,na,na,na,SafeDAG-MM eval cache (6-tuple+road),feeds eval_mm_*
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_nuscenes/adv_train.pkl,15237622,2026-03-24 16:42,Cache,SUPPORT,na,na,na,na,final (LSTM-era) cache,
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_nuscenes/adv_val.pkl,3810028,2026-03-24 17:29,Cache,SUPPORT,na,na,na,na,final (LSTM-era) cache,
+/misc/no_backups/d1551/d1551/data/adversarial_cache/final_nuscenes/base_with_road.pkl,18224713,2026-03-24 13:10,Cache,SUPPORT,na,na,na,na,final (LSTM-era) cache,
+/misc/no_backups/d1551/d1551/experiments/thesis_plots/ade_comparison.png,41823,2026-02-25 18:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/experiments/thesis_plots/collision_rate_comparison.png,43510,2026-02-25 18:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/experiments/thesis_plots/safety_accuracy_tradeoff.png,65748,2026-02-25 18:21,Figure,SUPPORT,na,na,na,na,Fig: safety-accuracy trade-off (Pareto),
+/misc/no_backups/d1551/d1551/experiments/thesis_plots/training_loss_curves.png,101304,2026-02-25 18:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/experiments/thesis_plots/validation_ade_curves.png,96223,2026-02-25 18:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.err,0,2026-05-22 13:36,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/40_regen_207012.out,14401,2026-05-22 20:34,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/41_train_207076.err,0,2026-05-23 11:45,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/41_train_207076.out,16084,2026-05-23 12:01,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.err,0,2026-05-23 12:30,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/42_eval_207080.out,12925,2026-05-23 13:12,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/ablate_207464.err,0,2026-05-27 10:31,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/ablate_207464.out,6491,2026-05-27 11:32,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/adv_figures_206349.err,137,2026-05-17 22:11,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/adv_figures_206349.out,138,2026-05-17 22:11,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/adv_figures_206350.err,124,2026-05-17 22:13,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/adv_figures_206350.out,138,2026-05-17 22:13,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/adv_figures_206351.err,55,2026-05-17 22:14,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/adv_figures_206351.out,252,2026-05-17 22:14,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/adv_figures_206352.err,538,2026-05-17 22:17,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/adv_figures_206352.out,250,2026-05-17 22:17,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/allfigs_207466.err,466,2026-05-27 11:38,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/allfigs_207466.out,7521,2026-05-27 11:38,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/allfigs_207474.err,0,2026-05-27 13:51,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/allfigs_207474.out,11335,2026-05-27 14:02,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.err,0,2026-05-15 16:11,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/feas_check_206181.out,7984,2026-05-15 16:17,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.err,0,2026-05-15 16:25,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/feas_check_206184.out,9207,2026-05-15 16:33,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/mm_videos_207087.err,0,2026-05-23 14:52,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/mm_videos_207087.out,11411,2026-05-23 15:08,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/safe_vids_206238.err,0,2026-05-16 11:59,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/safe_vids_206238.out,12365,2026-05-16 12:10,Run log,SUPPORT,na,na,na,na,run log,
+/misc/no_backups/d1551/d1551/logs/scenefigs_207247.err,0,2026-05-25 11:29,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/logs/scenefigs_207247.out,5996,2026-05-25 11:33,Run log,SUPPORT,na,na,na,na,SafeDAG-MM run log (prints thesis metrics),goldmine
+/misc/no_backups/d1551/d1551/notebooks/01_test_everything.ipynb,187725,2026-02-25 16:25,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/misc/no_backups/d1551/d1551/notebooks/02_load_nuscenes.ipynb,15234,2026-02-25 16:25,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/misc/no_backups/d1551/d1551/notebooks/03_train_baseline.ipynb,11277,2026-02-25 16:25,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/misc/no_backups/d1551/d1551/notebooks/04_train_collision_aware.ipynb,25405,2026-02-25 16:25,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/misc/no_backups/d1551/d1551/notebooks/baseline_predictions.png,211052,2026-02-25 16:25,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/notebooks/baseline_training_curves.png,98918,2026-02-25 16:25,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/notebooks/collision_aware_training_curves.png,189590,2026-02-25 16:25,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/notebooks/model_comparison.png,139010,2026-02-25 16:25,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/notebooks/side_by_side_comparison.png,229449,2026-02-25 16:25,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/notebooks/trajectory_samples.png,153093,2026-02-25 16:25,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/05_qualitative_scenes/06_scene_01_scene-0003_lane_follow.png,8053597,2026-05-27 13:55,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/05_qualitative_scenes/06_scene_02_scene-0045_lane_follow.png,8375479,2026-05-27 13:55,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/05_qualitative_scenes/06_scene_03_scene-0067_lane_follow.png,8308147,2026-05-27 13:56,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/05_qualitative_scenes/06_scene_04_scene-0068_lane_follow.png,7476357,2026-05-27 13:56,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/05_qualitative_scenes/06_scene_05_scene-0070_lane_follow.png,6303827,2026-05-27 13:56,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/06_time_strips/06_timestrip_01_scene-0003_lane_follow.png,502584,2026-05-27 13:59,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/06_time_strips/06_timestrip_02_scene-0013_lane_follow.png,402218,2026-05-27 13:59,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/06_time_strips/06_timestrip_03_scene-0045_lane_follow.png,633985,2026-05-27 13:59,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/07_before_after/07_before_after_01_scene-0003_lane_follow.png,952982,2026-05-27 14:02,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/07_before_after/07_before_after_02_scene-0013_lane_follow.png,828319,2026-05-27 14:02,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/07_before_after/07_before_after_03_scene-0045_lane_follow.png,1061051,2026-05-27 14:02,Figure,SUPPORT,na,na,na,na,Fig: qualitative scenes / time-strips,thesis figs 05-07
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_00050.pdf,22128,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_00050.png,256119,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_00623.pdf,22050,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_00623.png,201938,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_01196.pdf,22371,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_01196.png,201091,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_01769.pdf,21761,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_01769.png,201270,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_02342.pdf,21864,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_02342.png,246678,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_02916.pdf,23064,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/adv_02916.png,202922,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/story_threat_to_safe.pdf,47899,2026-05-17 22:26,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/story_threat_to_safe.png,381956,2026-05-17 22:26,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/summary_grid.pdf,34439,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/adversarial_viz/summary_grid.png,564964,2026-05-17 22:19,Figure,SUPPORT,na,na,na,na,Fig: adversarial illustration,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_16_crash.png,299337,2026-03-30 00:05,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_16_original.png,293106,2026-03-30 00:05,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_16_safe.png,330550,2026-03-30 00:05,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_17_crash.png,300875,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_17_original.png,294801,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_17_safe.png,332163,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_19_crash.png,336000,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_19_original.png,319464,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_19_safe.png,373709,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_20_crash.png,357567,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_20_original.png,341253,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_20_safe.png,395406,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_24_crash.png,315927,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_24_original.png,299927,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_24_safe.png,355258,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_25_crash.png,328545,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_25_original.png,313246,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes/scene_25_safe.png,367394,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/best_scenes_grid.png,1211283,2026-03-30 20:26,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_hero_comparison.png,382725,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_modification_grid.png,649333,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_scene_1.png,242098,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_scene_2.png,364015,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_scene_3.png,276746,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_scene_4.png,397551,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_scene_5.png,212166,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/bev_maps/bev_scene_6.png,139475,2026-03-17 16:21,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/closed_loop_1.png,670401,2026-03-23 11:46,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/closed_loop_2.png,1032980,2026-03-23 11:46,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/closed_loop_3.png,718217,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/closed_loop_4.png,516951,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_1_avoidance.png,306046,2026-03-23 11:46,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_1_crash.png,272327,2026-03-23 11:46,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_1_original.png,242060,2026-03-23 11:46,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_2_avoidance.png,344870,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_2_crash.png,311887,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_2_original.png,324539,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_3_avoidance.png,256537,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_3_crash.png,225212,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_3_original.png,214201,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_4_avoidance.png,187901,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_4_crash.png,152471,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/closed_loop_demo/scene_4_original.png,149347,2026-03-23 11:47,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_safe_videos_v2/metadata.json,3971,2026-05-16 12:10,Figure meta,SUPPORT,na,na,na,na,figure/video metadata,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_safedag_mm_videos/metadata.json,4410,2026-05-23 15:08,Figure meta,SUPPORT,na,na,na,na,figure/video metadata,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_10_3panel.png,396167,2026-03-30 00:00,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_10_crash.png,137011,2026-03-30 00:00,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_10_original.png,125820,2026-03-30 00:00,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_10_safe.png,165955,2026-03-30 00:00,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_11_3panel.png,332610,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_11_crash.png,141159,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_11_original.png,133197,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_11_safe.png,161119,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_12_3panel.png,445400,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_12_crash.png,197975,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_12_original.png,173203,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_12_safe.png,234380,2026-03-30 00:01,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_13_3panel.png,467010,2026-03-30 00:02,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_13_crash.png,161010,2026-03-30 00:02,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_13_original.png,131963,2026-03-30 00:02,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_13_safe.png,185246,2026-03-30 00:02,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_14_3panel.png,373981,2026-03-30 00:03,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_14_crash.png,114768,2026-03-30 00:03,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_14_original.png,121471,2026-03-30 00:03,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_14_safe.png,141493,2026-03-30 00:03,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_15_3panel.png,252403,2026-03-30 00:04,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_15_crash.png,86458,2026-03-30 00:04,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_15_original.png,74851,2026-03-30 00:04,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_15_safe.png,107217,2026-03-30 00:04,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_16_3panel.png,609733,2026-03-30 00:05,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_16_crash.png,299337,2026-03-30 00:05,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_16_original.png,293106,2026-03-30 00:05,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_16_safe.png,330550,2026-03-30 00:05,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_17_3panel.png,612764,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_17_crash.png,300875,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_17_original.png,294801,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_17_safe.png,332163,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_18_3panel.png,475130,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_18_crash.png,224159,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_18_original.png,198692,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_18_safe.png,254160,2026-03-30 00:06,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_19_3panel.png,670823,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_19_crash.png,336000,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_19_original.png,319464,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_19_safe.png,373709,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_1_3panel.png,682952,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_1_crash.png,264016,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_1_original.png,208303,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_1_safe.png,277061,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_20_3panel.png,703722,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_20_crash.png,357567,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_20_original.png,341253,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_20_safe.png,395406,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_21_3panel.png,372388,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_21_crash.png,154277,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_21_original.png,141835,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_21_safe.png,178867,2026-03-30 00:08,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_22_3panel.png,363420,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_22_crash.png,148018,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_22_original.png,135762,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_22_safe.png,173083,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_23_3panel.png,365544,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_23_crash.png,149782,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_23_original.png,137280,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_23_safe.png,173540,2026-03-30 00:09,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_24_3panel.png,644047,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_24_crash.png,315927,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_24_original.png,299927,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_24_safe.png,355258,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_25_3panel.png,664981,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_25_crash.png,328545,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_25_original.png,313246,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_25_safe.png,367394,2026-03-30 00:10,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_26_3panel.png,545621,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_26_crash.png,273063,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_26_original.png,251934,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_26_safe.png,292967,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_27_3panel.png,698486,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_27_crash.png,238198,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_27_original.png,245236,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_27_safe.png,259560,2026-03-30 00:11,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_28_3panel.png,729177,2026-03-30 00:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_28_crash.png,243991,2026-03-30 00:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_28_original.png,255268,2026-03-30 00:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_28_safe.png,264852,2026-03-30 00:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_29_3panel.png,577011,2026-03-30 00:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_29_crash.png,190064,2026-03-30 00:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_29_original.png,192495,2026-03-30 00:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_29_safe.png,215434,2026-03-30 00:13,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_2_3panel.png,458426,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_2_crash.png,276096,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_2_original.png,258020,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_2_safe.png,309425,2026-03-29 23:53,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_30_3panel.png,559070,2026-03-30 00:13,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_30_crash.png,184551,2026-03-30 00:13,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_30_original.png,185638,2026-03-30 00:13,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_30_safe.png,209493,2026-03-30 00:13,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_3_3panel.png,549659,2026-03-29 23:54,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_3_crash.png,190354,2026-03-29 23:54,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_3_original.png,193464,2026-03-29 23:54,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_3_safe.png,197013,2026-03-29 23:54,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_4_3panel.png,346496,2026-03-29 23:55,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_4_crash.png,138635,2026-03-29 23:55,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_4_original.png,122232,2026-03-29 23:55,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_4_safe.png,181614,2026-03-29 23:55,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_5_3panel.png,476398,2026-03-29 23:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_5_crash.png,175097,2026-03-29 23:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_5_original.png,177099,2026-03-29 23:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_5_safe.png,198856,2026-03-29 23:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_6_3panel.png,459914,2026-03-29 23:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_6_crash.png,161872,2026-03-29 23:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_6_original.png,147433,2026-03-29 23:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_6_safe.png,183065,2026-03-29 23:57,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_7_3panel.png,551070,2026-03-29 23:58,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_7_crash.png,188642,2026-03-29 23:58,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_7_original.png,186764,2026-03-29 23:58,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_7_safe.png,245237,2026-03-29 23:58,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_8_3panel.png,399798,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_8_crash.png,174096,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_8_original.png,124662,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_8_safe.png,193625,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_9_3panel.png,404025,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_9_crash.png,176200,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_9_original.png,128683,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_visualization/scene_9_safe.png,195559,2026-03-29 23:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/original_vs_adv/video_metadata.json,4318,2026-04-22 12:31,Figure meta,SUPPORT,na,na,na,na,figure/video metadata,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/pareto_plot_adv.png,354230,2026-03-30 20:26,Figure,SUPPORT,na,na,na,na,Fig: safety-accuracy trade-off (Pareto),
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/pareto_plot_clean.png,359136,2026-03-30 20:26,Figure,SUPPORT,na,na,na,na,Fig: safety-accuracy trade-off (Pareto),
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/pareto_plot_combined.png,476726,2026-03-30 20:26,Figure,SUPPORT,na,na,na,na,Fig: safety-accuracy trade-off (Pareto),
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_1_scene-0002_3panel.png,440922,2026-04-14 12:12,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_1_scene-0523-obj2_3panel.png,311911,2026-04-14 12:55,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_2_scene-0004_3panel.png,439542,2026-04-14 12:13,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_2_scene-0565-obj75_3panel.png,277521,2026-04-14 12:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_3_scene-0011_3panel.png,427513,2026-04-14 12:14,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_3_scene-0926-obj5_3panel.png,318879,2026-04-14 12:58,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_4_scene-0013_3panel.png,295782,2026-04-14 12:15,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_4_scene-0968-obj1_3panel.png,474761,2026-04-14 12:59,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_5_scene-0015_3panel.png,424967,2026-04-14 12:16,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/showcase_5_scene-0635-obj20_3panel.png,246381,2026-04-14 13:00,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/rank01_scene1086_panel.png,272884,2026-04-15 11:56,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/rank02_scene0328_panel.png,322780,2026-04-15 11:58,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/rank03_scene0193_panel.png,285499,2026-04-15 12:00,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/rank04_scene0856_panel.png,339187,2026-04-15 12:07,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/rank05_scene1023_panel.png,316170,2026-04-15 12:13,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/rank06_scene0500_panel.png,461341,2026-04-15 12:16,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/scores.json,3215,2026-04-15 12:16,Figure meta,SUPPORT,na,na,na,na,figure/video metadata,
+/misc/no_backups/d1551/d1551/presentation/beamer-template-iss/general.tex,15957,2026-02-25 16:25,LaTeX doc,SUPPORT,na,na,na,na,thesis/presentation source,
+/misc/no_backups/d1551/d1551/presentation/beamer-template-iss/iss-beamer-pres-template.pdf,255136,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/misc/no_backups/d1551/d1551/presentation/beamer-template-iss/iss-beamer-pres-template.tex,5281,2026-02-25 16:25,LaTeX doc,SUPPORT,na,na,na,na,thesis/presentation source,
+/misc/no_backups/d1551/d1551/presentation/beamer-template-iss/isslogo.pdf,49333,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/misc/no_backups/d1551/d1551/presentation/beamer-template-iss/isslogocolor.pdf,49393,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/misc/no_backups/d1551/d1551/presentation/beamer-template-iss/presentation.tex,2440,2026-02-25 16:25,LaTeX doc,SUPPORT,na,na,na,na,thesis/presentation source,
+/misc/no_backups/d1551/d1551/presentation/beamer-template-iss/university-logo.pdf,5795,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/misc/no_backups/d1551/d1551/results/final_challenger_comparison.json,2344,2026-03-25 10:11,Metrics JSON,SUPPORT,na,na,na,na,Baseline rows Challenger,baselines; SafeDAG-LSTM row=legacy
+/misc/no_backups/d1551/d1551/results/final_mm_challenger_history.json,33348,2026-05-23 12:01,Training history,SUPPORT,na,na,na,na,SafeDAG-MM training curve,per-epoch loss/minADE
+/misc/no_backups/d1551/d1551/results/final_mm_nuscenes_history.json,29194,2026-05-23 11:58,Training history,SUPPORT,na,na,na,na,SafeDAG-MM training curve,per-epoch loss/minADE
+/misc/no_backups/d1551/d1551/results/final_nuscenes_comparison.json,2322,2026-03-25 12:04,Metrics JSON,SUPPORT,na,na,na,na,Baseline rows (LSTM/Traj++/QCNet) nuScenes,baselines verified; SafeDAG-LSTM row=legacy
+/misc/no_backups/d1551/d1551/thesis/iss-thesis.pdf,110216,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/misc/no_backups/d1551/d1551/thesis/iss-thesis.tex,13750,2026-02-25 16:25,LaTeX doc,SUPPORT,na,na,na,na,thesis/presentation source,
+/misc/no_backups/d1551/d1551/thesis/isslogocolor.pdf,48759,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/misc/no_backups/d1551/d1551/thesis/university-logo.pdf,5795,2026-02-25 16:25,Document,SUPPORT,na,na,na,na,thesis / report PDF,
+/usrhomes/d1551/safedag_export/figures/best_scenes_grid.png,1211283,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/usrhomes/d1551/safedag_export/figures/pareto_plot_adv.png,354230,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,Fig: safety-accuracy trade-off (Pareto),
+/usrhomes/d1551/safedag_export/figures/pareto_plot_clean.png,359136,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,Fig: safety-accuracy trade-off (Pareto),
+/usrhomes/d1551/safedag_export/figures/pareto_plot_combined.png,476726,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,Fig: safety-accuracy trade-off (Pareto),
+/usrhomes/d1551/safedag_export/notebooks/01_test_everything.ipynb,187725,2026-06-01 11:39,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/usrhomes/d1551/safedag_export/notebooks/02_load_nuscenes.ipynb,15234,2026-06-01 11:39,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/usrhomes/d1551/safedag_export/notebooks/03_train_baseline.ipynb,11277,2026-06-01 11:39,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/usrhomes/d1551/safedag_export/notebooks/04_train_collision_aware.ipynb,25405,2026-06-01 11:39,Notebook,SUPPORT,na,na,na,na,exploratory notebook (early phase),legacy exploration
+/usrhomes/d1551/safedag_export/notebooks/baseline_predictions.png,211052,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/usrhomes/d1551/safedag_export/notebooks/baseline_training_curves.png,98918,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/usrhomes/d1551/safedag_export/notebooks/collision_aware_training_curves.png,189590,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/usrhomes/d1551/safedag_export/notebooks/model_comparison.png,139010,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/usrhomes/d1551/safedag_export/notebooks/side_by_side_comparison.png,229449,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/usrhomes/d1551/safedag_export/notebooks/trajectory_samples.png,153093,2026-06-01 11:39,Figure,SUPPORT,na,na,na,na,qualitative / video figure,
+/usrhomes/d1551/safedag_export/results/final_challenger_comparison.json,2344,2026-06-01 11:39,Metrics JSON,SUPPORT,na,na,na,na,Baseline rows Challenger,baselines; SafeDAG-LSTM row=legacy
+/usrhomes/d1551/safedag_export/results/final_mm_challenger_history.json,33348,2026-06-01 11:39,Training history,SUPPORT,na,na,na,na,SafeDAG-MM training curve,per-epoch loss/minADE
+/usrhomes/d1551/safedag_export/results/final_mm_nuscenes_history.json,29194,2026-06-01 11:39,Training history,SUPPORT,na,na,na,na,SafeDAG-MM training curve,per-epoch loss/minADE
+/usrhomes/d1551/safedag_export/results/final_nuscenes_comparison.json,2322,2026-06-01 11:39,Metrics JSON,SUPPORT,na,na,na,na,Baseline rows (LSTM/Traj++/QCNet) nuScenes,baselines verified; SafeDAG-LSTM row=legacy
+"data/adversarial_cache/nuscenes/{train,val}/*.pt  [COLLAPSED 14830 files]",61173750,2026-03-12 16:53,Cache,SUPPORT,na,na,na,na,adversarial 6-tuple cache (per-sample tensors),"14830 train+val tensors = the ""nuScenes training 14830"" fingerprint"
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/camera_bev_combined/video_metadata.json,188,2026-04-27 11:30,Metrics JSON,UNKNOWN,na,na,na,na,,unreadable / NaN tokens (figure metadata)
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_videos/metadata.json,208,2026-05-13 11:45,Metrics JSON,UNKNOWN,na,na,na,na,,unreadable / NaN tokens (figure metadata)
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/hard_safe_videos/metadata.json,162,2026-05-12 15:58,Metrics JSON,UNKNOWN,na,na,na,na,,unreadable / NaN tokens (figure metadata)
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/scene_scores.json,97,2026-04-14 13:00,Metrics JSON,UNKNOWN,na,na,na,na,,unreadable / NaN tokens (figure metadata)
+/misc/no_backups/d1551/d1551/checkpoints/challenger_advnusc/CA-LSTM.pt,2837686,2026-03-14 12:47,Checkpoint,LEGACY,"706,242",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/challenger_advnusc/DA-CA-LSTM_ours.pt,2874615,2026-03-14 12:50,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/collision_avoidance/model_extreme.pt,2869763,2026-03-20 15:18,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/collision_avoidance/model_high.pt,2869685,2026-03-20 15:08,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/collision_avoidance/model_low.pt,2869659,2026-03-20 14:47,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/collision_avoidance/model_medium.pt,2869737,2026-03-20 14:57,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/configs/safedag_adv_only.pt,3307861,2026-04-12 15:32,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/configs/safedag_adv_train.pt,3307909,2026-04-12 14:39,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/configs/safedag_clean_train.pt,3308005,2026-04-12 14:28,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final/safedag.pt,3306853,2026-03-23 16:06,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger/safedag.pt,3306853,2026-03-24 14:26,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/safedag.pt,3307686,2026-03-30 13:41,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/safedag_seed42.pt,3308745,2026-03-30 13:31,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/safedag_seed43.pt,3308745,2026-03-30 13:36,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_challenger_comparison/safedag_seed44.pt,3308745,2026-03-30 13:41,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes/safedag.pt,3306853,2026-03-24 18:12,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/safedag.pt,3307686,2026-03-30 20:25,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/safedag_seed42.pt,3308745,2026-03-30 19:54,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/safedag_seed43.pt,3308745,2026-03-30 20:09,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/safedag_seed44.pt,3308745,2026-03-30 20:25,Checkpoint,LEGACY,"822,278",na,na,na,(SafeDAG-LSTM 822K),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/CA-LSTM.pt,2837686,2026-03-14 15:24,Checkpoint,LEGACY,"706,242",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/DA-CA-LSTM_ours.pt,2874615,2026-03-14 15:34,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/best_challenger.pt,8623945,2026-03-13 17:30,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/best_challenger_v2.pt,8624392,2026-03-13 21:59,Checkpoint,LEGACY,"714,754",na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/challenger_results.json,38993,2026-03-13 17:30,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/challenger_v2_results.json,33985,2026-03-13 22:15,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/checkpoints/test_synthetic/best_model.pt,999413,2026-03-12 15:06,Checkpoint,LEGACY,0,na,na,na,(old CA-LSTM / collision-avoidance lambda-sweep),quarantine
+/misc/no_backups/d1551/d1551/checkpoints/test_synthetic/training_history.json,774,2026-03-12 15:06,Training history,LEGACY,na,na,na,na,(old baseline/CA training curves),March lineup
+/misc/no_backups/d1551/d1551/data/adversarial_cache/challenger/nuscenes_train_base.pkl,5,2026-03-12 17:28,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/challenger_advnusc/challenger_advnusc_adv_train.pkl,3510996,2026-03-14 12:35,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/challenger_advnusc/challenger_advnusc_adv_val.pkl,879255,2026-03-14 12:43,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/challenger_advnusc/challenger_advnusc_base.pkl,3974078,2026-03-14 12:05,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_adv_train.pkl,16529022,2026-03-14 14:30,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_adv_val.pkl,4132389,2026-03-14 15:07,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_adversarial_train.pkl,16529022,2026-03-13 16:45,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_adversarial_val.pkl,4132389,2026-03-13 17:21,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_base.pkl,16330211,2026-03-12 15:28,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_val_base.pkl,3489673,2026-03-12 15:29,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/v2_adv_train.pkl,16529022,2026-03-13 21:22,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/v2_adv_val.pkl,4132389,2026-03-13 21:58,Cache,LEGACY,na,na,na,na,(old adversarial cache),March/v2 caches
+/misc/no_backups/d1551/d1551/experiments/baseline_lstm/training_history.json,4942,2026-02-25 16:25,Training history,LEGACY,na,na,na,na,(old baseline/CA training curves),March lineup
+/misc/no_backups/d1551/d1551/experiments/collision_aware/training_history.json,9965,2026-02-25 16:25,Training history,LEGACY,na,na,na,na,(old baseline/CA training curves),March lineup
+/misc/no_backups/d1551/d1551/experiments/gpu_baseline_lstm/checkpoint_best.pt,1635160,2026-02-25 18:01,Checkpoint,LEGACY,na,na,na,na,(old GPU experiment: baseline/CA/GAT),quarantine
+/misc/no_backups/d1551/d1551/experiments/gpu_baseline_lstm/training_history.json,9580,2026-02-25 18:04,Training history,LEGACY,na,na,na,na,(old baseline/CA training curves),March lineup
+/misc/no_backups/d1551/d1551/experiments/gpu_collision_aware/checkpoint_best.pt,2833025,2026-02-25 18:05,Checkpoint,LEGACY,na,na,na,na,(old GPU experiment: baseline/CA/GAT),quarantine
+/misc/no_backups/d1551/d1551/experiments/gpu_collision_aware/training_history.json,9582,2026-02-25 18:10,Training history,LEGACY,na,na,na,na,(old baseline/CA training curves),March lineup
+/misc/no_backups/d1551/d1551/experiments/gpu_gat/checkpoint_best.pt,2650646,2026-02-25 18:11,Checkpoint,LEGACY,na,na,na,na,(old GPU experiment: baseline/CA/GAT),quarantine
+/misc/no_backups/d1551/d1551/experiments/gpu_gat/training_history.json,9563,2026-02-25 18:17,Training history,LEGACY,na,na,na,na,(old baseline/CA training curves),March lineup
+/misc/no_backups/d1551/d1551/experiments/gpu_results.json,284,2026-02-25 18:17,Training history,LEGACY,na,na,na,na,(old baseline/CA training curves),March lineup
+/misc/no_backups/d1551/d1551/results/ablation_results.json,808,2026-03-14 11:57,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/challenger_advnusc_results.json,1108,2026-03-14 12:50,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/collision_avoidance_results.json,2772,2026-03-20 15:18,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/config_experiments.json,2497,2026-04-12 15:32,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/evaluation_results.json,1305,2026-03-13 18:51,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/feasibility_challenger.json,7414,2026-05-15 16:33,Metrics JSON,LEGACY,na,na,na,na,"(old-model feasibility, ckpt=safedag.pt 822K)",superseded by eval_mm chosen_feasible_pct 99.6%
+/misc/no_backups/d1551/d1551/results/feasibility_nuscenes.json,4025,2026-05-15 16:31,Metrics JSON,LEGACY,na,na,na,na,"(old-model feasibility, ckpt=safedag.pt 822K)",superseded by eval_mm chosen_feasible_pct 99.6%
+/misc/no_backups/d1551/d1551/results/final_challenger_comparison_v2.json,5138,2026-03-30 13:41,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/final_challenger_comprehensive.json,6478,2026-03-30 20:25,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/final_challenger_hard_safety.json,572,2026-05-12 15:33,Metrics JSON,LEGACY,na,na,na,na,"(old-model hard safety v1, ADE~4.1)",superseded by hard_safety_v2
+/misc/no_backups/d1551/d1551/results/final_challenger_results.json,1338,2026-03-24 14:26,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/final_challenger_table.tex,1110,2026-03-30 20:25,LaTeX table,LEGACY,na,na,na,na,(old SafeDAG-LSTM 822K table),baselines also stale; do not use
+/misc/no_backups/d1551/d1551/results/final_nuscenes_comparison_v2.json,1042,2026-03-30 20:25,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/final_nuscenes_comprehensive.json,6485,2026-03-30 20:26,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/final_nuscenes_hard_safety.json,573,2026-05-12 15:33,Metrics JSON,LEGACY,na,na,na,na,"(old-model hard safety v1, ADE~4.1)",superseded by hard_safety_v2
+/misc/no_backups/d1551/d1551/results/final_nuscenes_results.json,1322,2026-03-24 18:12,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/final_nuscenes_table.tex,1108,2026-03-30 20:26,LaTeX table,LEGACY,na,na,na,na,(old SafeDAG-LSTM 822K table),baselines also stale; do not use
+/misc/no_backups/d1551/d1551/results/final_results.json,1335,2026-03-23 16:07,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/misc/no_backups/d1551/d1551/results/nuscenes_results.json,1103,2026-03-14 15:34,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/ablation_results.json,808,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/challenger_advnusc_results.json,1108,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/collision_avoidance_results.json,2772,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/config_experiments.json,2497,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/evaluation_results.json,1305,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/feasibility_challenger.json,7414,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,"(old-model feasibility, ckpt=safedag.pt 822K)",superseded by eval_mm chosen_feasible_pct 99.6%
+/usrhomes/d1551/safedag_export/results/feasibility_nuscenes.json,4025,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,"(old-model feasibility, ckpt=safedag.pt 822K)",superseded by eval_mm chosen_feasible_pct 99.6%
+/usrhomes/d1551/safedag_export/results/final_challenger_comparison_v2.json,5138,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/final_challenger_comprehensive.json,6478,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/final_challenger_hard_safety.json,572,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,"(old-model hard safety v1, ADE~4.1)",superseded by hard_safety_v2
+/usrhomes/d1551/safedag_export/results/final_challenger_results.json,1338,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/final_challenger_table.tex,1110,2026-06-01 11:39,LaTeX table,LEGACY,na,na,na,na,(old SafeDAG-LSTM 822K table),baselines also stale; do not use
+/usrhomes/d1551/safedag_export/results/final_nuscenes_comparison_v2.json,1042,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/final_nuscenes_comprehensive.json,6485,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/final_nuscenes_hard_safety.json,573,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,"(old-model hard safety v1, ADE~4.1)",superseded by hard_safety_v2
+/usrhomes/d1551/safedag_export/results/final_nuscenes_results.json,1322,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/final_nuscenes_table.tex,1108,2026-06-01 11:39,LaTeX table,LEGACY,na,na,na,na,(old SafeDAG-LSTM 822K table),baselines also stale; do not use
+/usrhomes/d1551/safedag_export/results/final_results.json,1335,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use
+/usrhomes/d1551/safedag_export/results/nuscenes_results.json,1103,2026-06-01 11:39,Metrics JSON,LEGACY,na,na,na,na,(old SafeDAG-LSTM / CA-LSTM),quarantine - do not use

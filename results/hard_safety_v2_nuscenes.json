@@ -1,0 +1,41 @@
+{
+  "config": {
+    "checkpoint": "/no_backups/d1551/d1551/checkpoints/final_nuscenes/safedag.pt",
+    "clean_cache": "/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_base.pkl",
+    "adv_cache": "/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_adversarial.pkl",
+    "safety_radius": 4.0,
+    "point_radius": 2.5,
+    "max_iters": 24,
+    "shift_step": 0.25
+  },
+  "splits": [
+    {
+      "label": "clean__model_only",
+      "apply_projection": false,
+      "n_samples": 14830,
+      "point_collisions": 2196,
+      "obb_collisions": 3606,
+      "point_collision_rate_pct": 14.807821982467969,
+      "obb_collision_rate_pct": 24.315576534052596,
+      "ade_mean": 7.697017625249566,
+      "fde_mean": 17.256619345876548,
+      "min_separation_mean": 6.722138877972438,
+      "min_separation_min": 0.11848312616348267,
+      "elapsed_seconds": 123.69348096847534
+    },
+    {
+      "label": "clean__hard_safety_v2",
+      "apply_projection": true,
+      "n_samples": 14830,
+      "point_collisions": 57,
+      "obb_collisions": 2017,
+      "point_collision_rate_pct": 0.38435603506405935,
+      "obb_collision_rate_pct": 13.600809170600133,
+      "ade_mean": 7.709304903694545,
+      "fde_mean": 17.265176636560934,
+      "min_separation_mean": 7.2833936046119065,
+      "min_separation_min": 0.15865646058835045,
+      "elapsed_seconds": 190.96989059448242
+    }
+  ]
+}

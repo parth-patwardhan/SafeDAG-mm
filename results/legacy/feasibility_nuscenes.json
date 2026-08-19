@@ -1,0 +1,137 @@
+{
+  "config": {
+    "checkpoint": "/no_backups/d1551/d1551/checkpoints/final_nuscenes/safedag.pt",
+    "clean_cache": "/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_base.pkl",
+    "adv_cache": "/no_backups/d1551/d1551/data/adversarial_cache/nuscenes/nuscenes_train_adversarial.pkl",
+    "output_json": "/no_backups/d1551/d1551/results/feasibility_nuscenes.json",
+    "safety_radius": 4.0,
+    "max_iters": 24,
+    "shift_step": 0.25,
+    "dt": 0.5,
+    "a_lon_lim": 8.0,
+    "a_lat_lim": 5.0,
+    "yaw_rate_lim": 0.8,
+    "jerk_lim": 10.0,
+    "max_samples": 0,
+    "device": "auto"
+  },
+  "splits": [
+    {
+      "label": "clean__model_only",
+      "apply_projection": false,
+      "apply_smoother": false,
+      "n_samples": 14830,
+      "feasible_count": 427,
+      "feasible_pct": 2.8792987188132164,
+      "violation_counts": {
+        "a_lon": 5630,
+        "a_lat": 5465,
+        "yaw_rate": 9342,
+        "jerk": 12760
+      },
+      "violation_pct": {
+        "a_lon": 37.96358732299393,
+        "a_lat": 36.85097774780849,
+        "yaw_rate": 62.993931220498986,
+        "jerk": 86.04180714767364
+      },
+      "peak_mean": {
+        "a_lon_max": 7.107033179140898,
+        "a_lat_max": 4.750428176821352,
+        "yaw_rate_max": 1.408788702381815,
+        "jerk_max": 15.60751014554922
+      },
+      "peak_p95": {
+        "a_lon_max": 12.020048983446769,
+        "a_lat_max": 8.705367701393527,
+        "yaw_rate_max": 3.553036000869993,
+        "jerk_max": 26.445837723609635
+      },
+      "peak_max": {
+        "a_lon_max": 15.297329039182195,
+        "a_lat_max": 15.569093888701198,
+        "yaw_rate_max": 6.282639059115777,
+        "jerk_max": 33.40408649471236
+      },
+      "elapsed_seconds": 76.61498093605042
+    },
+    {
+      "label": "clean__hard_safety_v2",
+      "apply_projection": true,
+      "apply_smoother": false,
+      "n_samples": 14830,
+      "feasible_count": 2880,
+      "feasible_pct": 19.420094403236682,
+      "violation_counts": {
+        "a_lon": 2779,
+        "a_lat": 3909,
+        "yaw_rate": 7903,
+        "jerk": 7703
+      },
+      "violation_pct": {
+        "a_lon": 18.739042481456508,
+        "a_lat": 26.35873229939312,
+        "yaw_rate": 53.2906271072151,
+        "jerk": 51.942009440323666
+      },
+      "peak_mean": {
+        "a_lon_max": 6.048211742658826,
+        "a_lat_max": 4.40600450241984,
+        "yaw_rate_max": 1.239731172573269,
+        "jerk_max": 12.74894176332892
+      },
+      "peak_p95": {
+        "a_lon_max": 11.739785330058488,
+        "a_lat_max": 10.178246566261894,
+        "yaw_rate_max": 3.5718073683209397,
+        "jerk_max": 33.24505595350365
+      },
+      "peak_max": {
+        "a_lon_max": 28.32142864431679,
+        "a_lat_max": 41.872455969598775,
+        "yaw_rate_max": 6.282927197432578,
+        "jerk_max": 98.77641295130985
+      },
+      "elapsed_seconds": 136.02803754806519
+    },
+    {
+      "label": "clean__proj_plus_smoother",
+      "apply_projection": true,
+      "apply_smoother": true,
+      "n_samples": 14830,
+      "feasible_count": 14475,
+      "feasible_pct": 97.6062036412677,
+      "violation_counts": {
+        "a_lon": 0,
+        "a_lat": 353,
+        "yaw_rate": 0,
+        "jerk": 2
+      },
+      "violation_pct": {
+        "a_lon": 0.0,
+        "a_lat": 2.380310182063385,
+        "yaw_rate": 0.0,
+        "jerk": 0.013486176668914364
+      },
+      "peak_mean": {
+        "a_lon_max": 3.585143911284573,
+        "a_lat_max": 3.1026526302381288,
+        "yaw_rate_max": 0.6439301022897489,
+        "jerk_max": 3.9643011019749776
+      },
+      "peak_p95": {
+        "a_lon_max": 6.118127107729888,
+        "a_lat_max": 4.871488790530784,
+        "yaw_rate_max": 0.7840000000000016,
+        "jerk_max": 6.853158577955157
+      },
+      "peak_max": {
+        "a_lon_max": 7.4553996131686375,
+        "a_lat_max": 10.000290299288281,
+        "yaw_rate_max": 0.7840000000000265,
+        "jerk_max": 12.197591656222647
+      },
+      "elapsed_seconds": 139.82069730758667
+    }
+  ]
+}

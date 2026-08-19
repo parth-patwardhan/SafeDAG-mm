@@ -1,0 +1,25 @@
+{
+  "dataset": "final_nuscenes",
+  "safety_radius": 2.5,
+  "clean": {
+    "n_samples": 1851,
+    "soft_ade": 4.0984,
+    "soft_col_rate": 1.5667,
+    "hard_ade": 4.1058,
+    "hard_col_rate": 0.0,
+    "hard_avg_min_dist": Infinity,
+    "hard_avg_dest_dist": 9.488,
+    "hard_col_count": 0
+  },
+  "adversarial": {
+    "n_samples": 1851,
+    "soft_ade": 4.135,
+    "soft_col_rate": 6.3209,
+    "hard_ade": 4.2157,
+    "hard_col_rate": 0.0,
+    "hard_avg_min_dist": 3.34,
+    "hard_avg_dest_dist": 9.523,
+    "hard_col_count": 0
+  },
+  "timestamp": "Tue May 12 15:33:10 2026"
+}

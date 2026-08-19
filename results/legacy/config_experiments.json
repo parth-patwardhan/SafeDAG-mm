@@ -1,0 +1,132 @@
+{
+  "config_a": {
+    "clean": {
+      "ade": 4.0962,
+      "fde": 9.3278,
+      "col_rate": 1.13,
+      "offroad": 8.1,
+      "n_samples": 1851
+    },
+    "adv": {
+      "ade": 4.1401,
+      "fde": 9.3457,
+      "col_rate": 4.16,
+      "offroad": 8.1,
+      "n_samples": 1851
+    }
+  },
+  "config_b": {
+    "clean": {
+      "ade": 4.1643,
+      "fde": 9.3895,
+      "col_rate": 1.35,
+      "offroad": 8.16,
+      "n_samples": 1851
+    },
+    "adv": {
+      "ade": 4.0698,
+      "fde": 9.2299,
+      "col_rate": 4.11,
+      "offroad": 8.16,
+      "n_samples": 1851
+    }
+  },
+  "config_c": {
+    "clean": {
+      "ade": 3.3907,
+      "fde": 7.6938,
+      "col_rate": 2.82,
+      "offroad": 3.13,
+      "n_samples": 319
+    },
+    "adv": {
+      "ade": 3.4015,
+      "fde": 7.7379,
+      "col_rate": 9.4,
+      "offroad": 3.13,
+      "n_samples": 319
+    }
+  },
+  "config_d": {
+    "Baseline LSTM": {
+      "clean": {
+        "ade": 3.6557,
+        "fde": 8.7853,
+        "col_rate": 21.56,
+        "offroad": 8.1,
+        "n_samples": 1851
+      },
+      "adv": {
+        "ade": 3.6557,
+        "fde": 8.7853,
+        "col_rate": 70.12,
+        "offroad": 8.1,
+        "n_samples": 1851
+      }
+    },
+    "CA-LSTM": {
+      "clean": {
+        "ade": 4.2379,
+        "fde": 10.0347,
+        "col_rate": 26.36,
+        "offroad": 8.0,
+        "n_samples": 1851
+      },
+      "adv": {
+        "ade": 4.1408,
+        "fde": 9.9014,
+        "col_rate": 68.13,
+        "offroad": 8.05,
+        "n_samples": 1851
+      }
+    },
+    "Trajectron++": {
+      "clean": {
+        "ade": 4.8041,
+        "fde": 11.2952,
+        "col_rate": 22.2,
+        "offroad": 8.1,
+        "n_samples": 1851
+      },
+      "adv": {
+        "ade": 4.8806,
+        "fde": 11.4695,
+        "col_rate": 58.67,
+        "offroad": 8.1,
+        "n_samples": 1851
+      }
+    },
+    "QCNet": {
+      "clean": {
+        "ade": 6.9137,
+        "fde": 14.2256,
+        "col_rate": 24.42,
+        "offroad": 7.78,
+        "n_samples": 1851
+      },
+      "adv": {
+        "ade": 6.0632,
+        "fde": 12.5757,
+        "col_rate": 66.99,
+        "offroad": 7.83,
+        "n_samples": 1851
+      }
+    },
+    "SafeDAG-LSTM": {
+      "clean": {
+        "ade": 4.1643,
+        "fde": 9.3895,
+        "col_rate": 1.35,
+        "offroad": 8.16,
+        "n_samples": 1851
+      },
+      "adv": {
+        "ade": 4.0698,
+        "fde": 9.2299,
+        "col_rate": 4.11,
+        "offroad": 8.16,
+        "n_samples": 1851
+      }
+    }
+  }
+}

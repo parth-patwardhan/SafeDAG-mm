@@ -1,0 +1,25 @@
+{
+  "dataset": "final_challenger",
+  "safety_radius": 2.5,
+  "clean": {
+    "n_samples": 319,
+    "soft_ade": 3.3697,
+    "soft_col_rate": 3.1348,
+    "hard_ade": 3.411,
+    "hard_col_rate": 0.0,
+    "hard_avg_min_dist": 11.361,
+    "hard_avg_dest_dist": 7.252,
+    "hard_col_count": 0
+  },
+  "adversarial": {
+    "n_samples": 319,
+    "soft_ade": 3.4232,
+    "soft_col_rate": 3.4483,
+    "hard_ade": 3.4984,
+    "hard_col_rate": 0.0,
+    "hard_avg_min_dist": 3.281,
+    "hard_avg_dest_dist": 7.339,
+    "hard_col_count": 0
+  },
+  "timestamp": "Tue May 12 15:33:31 2026"
+}

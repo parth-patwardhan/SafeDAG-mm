@@ -1,0 +1,69 @@
+{
+  "config": {
+    "checkpoint": "/misc/no_backups/d1551/d1551/checkpoints/final_mm_nuscenes/safedag_mm.pt",
+    "clean_cache": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/base_with_road.pkl",
+    "adv_cache": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/adv_val.pkl",
+    "output_json": "/no_backups/d1551/d1551/results/v2_1pt0/eval_seed42_NN.json",
+    "batch_size": 64,
+    "safety_radius": 4.0,
+    "point_radius": 2.5,
+    "max_iters": 24,
+    "shift_step": 0.25,
+    "dt": 0.5,
+    "hidden_dim": 128,
+    "num_modes": 6,
+    "max_samples": 0,
+    "device": "auto"
+  },
+  "splits": [
+    {
+      "label": "clean",
+      "n_samples": 9254,
+      "ade_minK_mean": 1.3105524588446575,
+      "fde_minK_mean": 2.5753944638352424,
+      "mr_at_2m_pct": 46.20704560190188,
+      "ade_top1_mean": 3.247795605322703,
+      "fde_top1_mean": 7.513016816196373,
+      "ade_chosen_mean": 4.009989724367797,
+      "fde_chosen_mean": 8.869499661904163,
+      "chosen_obb_col_pct": 4.462934947049924,
+      "chosen_point_col_pct": 0.2809595850443052,
+      "chosen_feasible_pct": 99.60017289820618,
+      "chosen_min_sep_mean": 6.101811183180837,
+      "chosen_min_sep_min": 0.44891918884544557,
+      "any_safe_pt_pct": 99.7190404149557,
+      "any_feasible_pct": 99.9459693105684,
+      "elapsed_seconds": 821.0271210670471
+    },
+    {
+      "label": "adversarial",
+      "n_samples": 1851,
+      "ade_minK_mean": 2.306981738787868,
+      "fde_minK_mean": 4.960912042605515,
+      "mr_at_2m_pct": 67.31496488384657,
+      "ade_top1_mean": 4.162383167357911,
+      "fde_top1_mean": 9.589050812736307,
+      "ade_chosen_mean": 6.748134646364548,
+      "fde_chosen_mean": 14.963429216318811,
+      "chosen_obb_col_pct": 18.74662344678552,
+      "chosen_point_col_pct": 1.3506212857914641,
+      "chosen_feasible_pct": 96.11021069692059,
+      "chosen_min_sep_mean": 3.9702397802731437,
+      "chosen_min_sep_min": 0.17723968300526916,
+      "any_safe_pt_pct": 98.64937871420854,
+      "any_feasible_pct": 99.40572663425175,
+      "elapsed_seconds": 208.5369746685028
+    }
+  ],
+  "latency_ms": {
+    "forward_mean": 0.3402812979355313,
+    "forward_median": 0.3385948830327834,
+    "pipeline_mean": 92.09886130177193,
+    "pipeline_median": 77.10838201455772,
+    "total_mean": 92.43914259970747,
+    "gpu": "NVIDIA GeForce GTX 1080 Ti",
+    "batch_size": 64,
+    "n_forward_samples": 172,
+    "n_pipeline_samples": 11095
+  }
+}

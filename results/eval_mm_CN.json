@@ -1,0 +1,52 @@
+{
+  "config": {
+    "checkpoint": "/no_backups/d1551/d1551/checkpoints/final_mm_challenger/safedag_mm.pt",
+    "clean_cache": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/base_with_road.pkl",
+    "adv_cache": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/adv_val.pkl",
+    "output_json": "/no_backups/d1551/d1551/results/eval_mm_CN.json",
+    "batch_size": 64,
+    "safety_radius": 4.0,
+    "point_radius": 2.5,
+    "max_iters": 24,
+    "shift_step": 0.25,
+    "dt": 0.5,
+    "hidden_dim": 128,
+    "num_modes": 6,
+    "max_samples": 0,
+    "device": "auto"
+  },
+  "splits": [
+    {
+      "label": "clean",
+      "n_samples": 9254,
+      "ade_minK_mean": 3.590597832535587,
+      "ade_top1_mean": 5.897777892325515,
+      "ade_chosen_mean": 6.861346092205854,
+      "fde_chosen_mean": 15.040033875415768,
+      "chosen_point_col_pct": 0.17289820618111088,
+      "chosen_obb_col_pct": 4.4521288091636055,
+      "chosen_feasible_pct": 99.7190404149557,
+      "chosen_min_sep_mean": 6.607068698600498,
+      "chosen_min_sep_min": 1.5350846294735205,
+      "any_safe_pt_pct": 99.82710179381888,
+      "any_feasible_pct": 99.96758158634104,
+      "elapsed_seconds": 782.7740881443024
+    },
+    {
+      "label": "adversarial",
+      "n_samples": 1851,
+      "ade_minK_mean": 3.575329734981543,
+      "ade_top1_mean": 6.0602074327628594,
+      "ade_chosen_mean": 8.421965912675017,
+      "fde_chosen_mean": 18.367298977867826,
+      "chosen_point_col_pct": 1.8368449486763911,
+      "chosen_obb_col_pct": 15.667206915180984,
+      "chosen_feasible_pct": 95.13776337115073,
+      "chosen_min_sep_mean": 4.745632647475624,
+      "chosen_min_sep_min": 0.6134819550315501,
+      "any_safe_pt_pct": 98.16315505132361,
+      "any_feasible_pct": 98.75742841707186,
+      "elapsed_seconds": 190.1858880519867
+    }
+  ]
+}

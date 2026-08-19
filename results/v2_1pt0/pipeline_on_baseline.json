@@ -1,0 +1,81 @@
+{
+  "config": {
+    "mm_checkpoint": "/no_backups/d1551/d1551/checkpoints/final_mm_nuscenes/safedag_mm.pt",
+    "baseline_checkpoint": "/no_backups/d1551/d1551/checkpoints/final_nuscenes_comparison/baseline.pt",
+    "clean_cache": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/base_with_road.pkl",
+    "adv_cache": "/no_backups/d1551/d1551/data/adversarial_cache/final_mm_nuscenes/adv_val.pkl",
+    "output_json": "/no_backups/d1551/d1551/results/v2_1pt0/pipeline_on_baseline.json",
+    "safety_radius": 4.0,
+    "point_radius": 2.5,
+    "dt": 0.5,
+    "max_clean": 0,
+    "max_adv": 0,
+    "hidden_dim": 128,
+    "num_modes": 6,
+    "max_iters": 24,
+    "shift_step": 0.25,
+    "device": "auto"
+  },
+  "splits": {
+    "clean": {
+      "baseline_raw": {
+        "n": 9254,
+        "ade": 2.918665550756247,
+        "pt_col": 26.982926302139614,
+        "obb_col": 54.441322671277284,
+        "feas": 96.95266911605792
+      },
+      "baseline_pipeline": {
+        "n": 9254,
+        "ade": 3.4945692953581315,
+        "pt_col": 3.97665874216555,
+        "obb_col": 15.063756213529283,
+        "feas": 99.3840501404798
+      },
+      "mm_top1_pipeline": {
+        "n": 9254,
+        "ade": 4.009837915217266,
+        "pt_col": 5.478711908363951,
+        "obb_col": 18.132699373244,
+        "feas": 98.28182407607521
+      },
+      "mm_K6_pipeline": {
+        "n": 9254,
+        "ade": 4.009989724367797,
+        "pt_col": 0.2809595850443052,
+        "obb_col": 4.462934947049924,
+        "feas": 99.60017289820618
+      }
+    },
+    "adversarial": {
+      "baseline_raw": {
+        "n": 1851,
+        "ade": 3.674663055831036,
+        "pt_col": 77.09346299297677,
+        "obb_col": 87.25013506212858,
+        "feas": 92.38249594813614
+      },
+      "baseline_pipeline": {
+        "n": 1851,
+        "ade": 5.576745902027456,
+        "pt_col": 25.5537547271745,
+        "obb_col": 54.78119935170178,
+        "feas": 90.59967585089142
+      },
+      "mm_top1_pipeline": {
+        "n": 1851,
+        "ade": 6.1002014747751305,
+        "pt_col": 28.84927066450567,
+        "obb_col": 58.995137763371154,
+        "feas": 88.3846569421934
+      },
+      "mm_K6_pipeline": {
+        "n": 1851,
+        "ade": 6.748134646364548,
+        "pt_col": 1.3506212857914641,
+        "obb_col": 18.74662344678552,
+        "feas": 96.11021069692059
+      }
+    }
+  }
+}

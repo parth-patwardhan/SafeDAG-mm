@@ -1,0 +1,359 @@
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/challenger_results.json
+  topkeys: ['model', 'final_metrics', 'best_epoch', 'total_time_minutes', 'n_params', 'baseline_ade', 'args', 'history']
+  signals: ['ca-lstm', '822', '4.11', '7.94']
+  metrics: {'col': 0.25, 'ade': 1.822, 'fde': 4.549, 'collision_rate': 90.459, 'lambda_collision': 0.5, 'train_col': 0.348, 'val_col': 0.115, 'val_ade': 11.096, 'val_fde': 21.581, 'val_collision_rate': 53.641}
+
+/misc/no_backups/d1551/d1551/checkpoints/nuscenes/challenger_v2_results.json
+  topkeys: ['model', 'clean', 'adversarial', 'ade_degradation_pct', 'best_epoch', 'total_minutes', 'n_params', 'history']
+  signals: ['ca-lstm', '822', '7.94']
+  metrics: {'ade': 3.693, 'fde': 9.243, 'collision_rate': 36.817, 'ade_degradation_pct': -0.679, 'clean_ade': 6.301, 'clean_fde': 13.596, 'clean_col': 45.212, 'adv_ade': 6.314, 'adv_fde': 13.62, 'adv_col': 69.858, 'combined_ade': 6.308}
+
+/misc/no_backups/d1551/d1551/checkpoints/test_synthetic/config.json
+  topkeys: ['dataset', 'data_root', 'nuscenes_version', 'cache_dir', 'obs_len', 'pred_len', 'max_neighbors', 'hidden_dim', 'prov_embed_dim', 'dropout', 'epochs', 'batch_size', 'lr', 'weight_decay', 'lambda_collision', 'adv_weight', 'patience', 'num_workers', 'device', 'output_dir', 'save_every']
+  signals: []
+  metrics: {'lambda_collision': 0.5}
+
+/misc/no_backups/d1551/d1551/checkpoints/test_synthetic/training_history.json
+  topkeys: ['loss', 'train_ade', 'train_col', 'val_ade', 'val_fde', 'val_col_rate']
+  signals: []
+
+/misc/no_backups/d1551/d1551/.claude/settings.local.json
+  topkeys: ['permissions']
+  signals: ['safedag_mm']
+
+/misc/no_backups/d1551/d1551/experiments/baseline_lstm/training_history.json
+  topkeys: ['train_loss', 'val_loss', 'val_ade', 'val_fde']
+  signals: ['822']
+
+/misc/no_backups/d1551/d1551/experiments/collision_aware/training_history.json
+  topkeys: ['train_loss', 'train_mse', 'train_col', 'val_loss', 'val_mse', 'val_col', 'val_ade', 'val_fde']
+  signals: ['822']
+
+/misc/no_backups/d1551/d1551/experiments/gpu_baseline_lstm/training_history.json
+  topkeys: ['train_loss', 'val_loss', 'val_ade', 'val_fde']
+  signals: ['822']
+
+/misc/no_backups/d1551/d1551/experiments/gpu_collision_aware/training_history.json
+  topkeys: ['train_loss', 'val_loss', 'val_ade', 'val_fde']
+  signals: ['822', '4.22']
+
+/misc/no_backups/d1551/d1551/experiments/gpu_gat/training_history.json
+  topkeys: ['train_loss', 'val_loss', 'val_ade', 'val_fde']
+  signals: []
+
+/misc/no_backups/d1551/d1551/experiments/gpu_results.json
+  topkeys: ['Baseline LSTM', 'Collision-Aware LSTM', 'GAT Predictor']
+  signals: []
+  metrics: {'ade': 1.008, 'col_rate': 0.305}
+
+[UNREADABLE] /misc/no_backups/d1551/d1551/outputs/thesis_figures/camera_bev_combined/video_metadata.json: Expecting value: line 9 column 16 (char 188)
+
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_safedag_mm_videos/metadata.json
+  topkeys: <list len 15>
+  signals: ['822', '4.22']
+  metrics: {'col_free': True, 'feasible': True}
+
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/final_safe_videos_v2/metadata.json
+  topkeys: <list len 15>
+  signals: ['822']
+  metrics: {'col_free': True}
+
+[UNREADABLE] /misc/no_backups/d1551/d1551/outputs/thesis_figures/final_videos/metadata.json: Expecting value: line 10 column 17 (char 208)
+
+[UNREADABLE] /misc/no_backups/d1551/d1551/outputs/thesis_figures/hard_safe_videos/metadata.json: Expecting value: line 10 column 17 (char 162)
+
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/original_vs_adv/video_metadata.json
+  topkeys: <list len 15>
+  signals: []
+
+[UNREADABLE] /misc/no_backups/d1551/d1551/outputs/thesis_figures/premium_videos/scene_scores.json: Expecting value: line 6 column 17 (char 97)
+
+/misc/no_backups/d1551/d1551/outputs/thesis_figures/safedag_knockout/scores.json
+  topkeys: <list len 6>
+  signals: []
+
+/misc/no_backups/d1551/d1551/results/ablation/ablation_results.json
+  topkeys: ['config', 'results']
+  signals: ['822', '5.44', '7.94', 'obb']
+  metrics: {'ade_mean': 3.248, 'fde_mean': 7.513, 'pt_col_pct': 26.443, 'obb_col_pct': 55.122, 'feasibility_pct': 86.892}
+
+/misc/no_backups/d1551/d1551/results/ablation_results.json
+  topkeys: ['no_prov', 'with_prov']
+  signals: ['ca-lstm']
+  metrics: {'ade': 3.832, 'fde': 9.046, 'collision_rate': 31.591, 'ade_degradation': -3.28, 'col_degradation': 42.583}
+
+/misc/no_backups/d1551/d1551/results/challenger_advnusc_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'DA-CA-LSTM (ours)']
+  signals: ['ca-lstm']
+  metrics: {'ade': 3.585, 'fde': 9.097, 'collision_rate': 20.761, 'ade_degradation_pct': 0.0, 'col_degradation_pp': 49.128}
+
+/misc/no_backups/d1551/d1551/results/collision_avoidance_results.json
+  topkeys: ['Low (λ=0.3)', 'Medium (λ=2.0)', 'High (λ=5.0)', 'Extreme (λ=10.0)']
+  signals: []
+  metrics: {'lambda_col': 0.3, 'ade': 8.537, 'fde': 17.848, 'collision_rate_raw': 45.145, 'collision_rate_safe': 45.145}
+
+/misc/no_backups/d1551/d1551/results/config_experiments.json
+  topkeys: ['config_a', 'config_b', 'config_c', 'config_d']
+  signals: ['ca-lstm', 'safedag-lstm', '4.11', '4.22']
+  metrics: {'ade': 4.096, 'fde': 9.328, 'col_rate': 1.13}
+
+/misc/no_backups/d1551/d1551/results/eval_mm_CC.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', 'obb']
+  metrics: {'ade_minK_mean': 1.068, 'ade_top1_mean': 3.508, 'ade_chosen_mean': 4.744, 'fde_chosen_mean': 10.414, 'chosen_point_col_pct': 0.377, 'chosen_obb_col_pct': 7.165, 'chosen_feasible_pct': 99.686, 'any_feasible_pct': 100.0}
+
+/misc/no_backups/d1551/d1551/results/eval_mm_CN.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', 'obb']
+  metrics: {'ade_minK_mean': 3.591, 'ade_top1_mean': 5.898, 'ade_chosen_mean': 6.861, 'fde_chosen_mean': 15.04, 'chosen_point_col_pct': 0.173, 'chosen_obb_col_pct': 4.452, 'chosen_feasible_pct': 99.719, 'any_feasible_pct': 99.968}
+
+/misc/no_backups/d1551/d1551/results/eval_mm_NC.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', 'obb']
+  metrics: {'ade_minK_mean': 1.32, 'ade_top1_mean': 3.407, 'ade_chosen_mean': 4.813, 'fde_chosen_mean': 10.906, 'chosen_point_col_pct': 0.377, 'chosen_obb_col_pct': 5.594, 'chosen_feasible_pct': 99.623, 'any_feasible_pct': 100.0}
+
+/misc/no_backups/d1551/d1551/results/eval_mm_NN.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', '822', '5.44', '7.94', 'obb']
+  metrics: {'ade_minK_mean': 1.311, 'ade_top1_mean': 3.248, 'ade_chosen_mean': 5.441, 'fde_chosen_mean': 12.373, 'chosen_point_col_pct': 0.281, 'chosen_obb_col_pct': 4.463, 'chosen_feasible_pct': 99.6, 'any_feasible_pct': 99.946}
+
+/misc/no_backups/d1551/d1551/results/eval_mm_nuscenes_latency.json
+  topkeys: ['config', 'splits', 'latency_ms']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', '822', 'obb']
+  metrics: {'ade_minK_mean': 1.26, 'fde_minK_mean': 2.494, 'ade_top1_mean': 4.017, 'fde_top1_mean': 9.26, 'ade_chosen_mean': 4.404, 'fde_chosen_mean': 10.06, 'chosen_obb_col_pct': 2.333, 'chosen_point_col_pct': 0.0, 'chosen_feasible_pct': 100.0, 'any_feasible_pct': 100.0}
+
+/misc/no_backups/d1551/d1551/results/evaluation_results.json
+  topkeys: ['Baseline LSTM_clean', 'Baseline LSTM_adv', 'Baseline LSTM_degradation', 'CA-LSTM_clean', 'CA-LSTM_adv', 'CA-LSTM_degradation', 'DA-CA-LSTM (ours)_clean', 'DA-CA-LSTM (ours)_adv', 'DA-CA-LSTM (ours)_degradation']
+  signals: ['ca-lstm', '822']
+  metrics: {'ade': 3.601, 'fde': 8.779, 'collision_rate': 33.277, 'ade_increase_pct': 0.0, 'collision_rate_increase': 43.695}
+
+/misc/no_backups/d1551/d1551/results/feasibility_challenger.json
+  topkeys: ['config', 'splits']
+  signals: ['822', '4.11', '4.22']
+  metrics: {'feasible_count': 463, 'feasible_pct': 14.694}
+
+/misc/no_backups/d1551/d1551/results/feasibility_nuscenes.json
+  topkeys: ['config', 'splits']
+  signals: []
+  metrics: {'feasible_count': 427, 'feasible_pct': 2.879}
+
+/misc/no_backups/d1551/d1551/results/final_challenger_comparison.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.683, 'fde': 9.843, 'collision_rate': 35.11, 'ade_degradation': 0.0, 'col_degradation': 39.812}
+
+/misc/no_backups/d1551/d1551/results/final_challenger_comparison_v2.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', 'seed_stats', '822']
+  metrics: {'ade': 3.416, 'ade_std': 2.242, 'fde': 7.979, 'fde_std': 5.789, 'collision_rate': 32.602, 'ade_degradation': 0.0, 'col_degradation': 37.618, 'clean_col_mean': 33.02, 'clean_col_std': 0.391, 'adv_col_mean': 67.189, 'adv_col_std': 2.713, 'clean_ade_mean': 3.592, 'clean_ade_std': 0.153, 'adv_ade_mean': 3.592}
+
+/misc/no_backups/d1551/d1551/results/final_challenger_comprehensive.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.416, 'ade_ci': 0.0, 'ade_std': 2.242, 'ade_std_ci': 0.0, 'fde': 7.979, 'fde_ci': 0.0, 'fde_std': 5.789, 'fde_std_ci': 0.0, 'collision_rate': 32.602, 'collision_rate_ci': 0.0, 'ade_degradation': 0.0, 'col_degradation': 37.618}
+
+/misc/no_backups/d1551/d1551/results/final_challenger_hard_safety.json
+  topkeys: ['dataset', 'safety_radius', 'clean', 'adversarial', 'timestamp']
+  signals: []
+  metrics: {'soft_ade': 3.37, 'soft_col_rate': 3.135, 'hard_ade': 3.411, 'hard_col_rate': 0.0, 'hard_col_count': 0}
+
+/misc/no_backups/d1551/d1551/results/final_challenger_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm']
+  metrics: {'ade': 3.71, 'fde': 9.728, 'collision_rate': 31.975, 'ade_degradation': 0.0, 'col_degradation': 29.781}
+
+/misc/no_backups/d1551/d1551/results/final_mm_challenger_history.json
+  topkeys: <list len 56>
+  signals: ['822', '4.11', '4.22', '5.44']
+  metrics: {'collision': 0.569, 'val_minK_ade': 17.699, 'val_top1_ade': 17.699, 'val_minK_fde': 34.844, 'best_minK_ade': 17.699}
+
+/misc/no_backups/d1551/d1551/results/final_mm_nuscenes_history.json
+  topkeys: <list len 49>
+  signals: ['822', '4.22']
+  metrics: {'collision': 0.141, 'val_minK_ade': 6.319, 'val_top1_ade': 8.548, 'val_minK_fde': 14.466, 'best_minK_ade': 6.319}
+
+/misc/no_backups/d1551/d1551/results/final_nuscenes_comparison.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.697, 'fde': 8.832, 'collision_rate': 21.34, 'ade_degradation': 0.0, 'col_degradation': 48.784}
+
+/misc/no_backups/d1551/d1551/results/final_nuscenes_comparison_v2.json
+  topkeys: ['SafeDAG-LSTM (ours)']
+  signals: ['safedag-lstm', 'seed_stats', '822']
+  metrics: {'ade': 4.098, 'ade_std': 3.091, 'fde': 9.463, 'fde_std': 7.925, 'collision_rate': 1.621, 'ade_degradation': 0.895, 'col_degradation': 6.105, 'clean_col_mean': 1.477, 'clean_col_std': 0.243, 'adv_col_mean': 6.897, 'adv_col_std': 0.587, 'clean_ade_mean': 4.214, 'clean_ade_std': 0.087, 'adv_ade_mean': 4.2}
+
+/misc/no_backups/d1551/d1551/results/final_nuscenes_comprehensive.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.675, 'ade_ci': 0.0, 'ade_std': 3.008, 'ade_std_ci': 0.0, 'fde': 8.779, 'fde_ci': 0.0, 'fde_std': 7.552, 'fde_std_ci': 0.0, 'collision_rate': 21.07, 'collision_rate_ci': 0.0, 'ade_degradation': 0.0, 'col_degradation': 47.38}
+
+/misc/no_backups/d1551/d1551/results/final_nuscenes_hard_safety.json
+  topkeys: ['dataset', 'safety_radius', 'clean', 'adversarial', 'timestamp']
+  signals: []
+  metrics: {'soft_ade': 4.098, 'soft_col_rate': 1.567, 'hard_ade': 4.106, 'hard_col_rate': 0.0, 'hard_col_count': 0}
+
+/misc/no_backups/d1551/d1551/results/final_nuscenes_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm']
+  metrics: {'ade': 3.659, 'fde': 8.765, 'collision_rate': 20.043, 'ade_degradation': 0.0, 'col_degradation': 50.675}
+
+/misc/no_backups/d1551/d1551/results/final_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm']
+  metrics: {'ade': 3.602, 'fde': 9.337, 'collision_rate': 26.019, 'ade_degradation': 0.0, 'col_degradation': 43.887}
+
+/misc/no_backups/d1551/d1551/results/hard_safety_v2_challenger.json
+  topkeys: ['config', 'splits']
+  signals: ['5.44', 'obb']
+  metrics: {'point_collisions': 470, 'obb_collisions': 723, 'point_collision_rate_pct': 14.916, 'obb_collision_rate_pct': 22.945, 'ade_mean': 12.836, 'fde_mean': 23.892}
+
+/misc/no_backups/d1551/d1551/results/hard_safety_v2_nuscenes.json
+  topkeys: ['config', 'splits']
+  signals: ['obb']
+  metrics: {'point_collisions': 2196, 'obb_collisions': 3606, 'point_collision_rate_pct': 14.808, 'obb_collision_rate_pct': 24.316, 'ade_mean': 7.697, 'fde_mean': 17.257}
+
+/misc/no_backups/d1551/d1551/results/nuscenes_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'DA-CA-LSTM (ours)']
+  signals: ['ca-lstm', '822']
+  metrics: {'ade': 3.713, 'fde': 8.704, 'collision_rate': 32.738, 'ade_degradation_pct': 0.0, 'col_degradation_pp': 44.336}
+
+/usrhomes/d1551/safedag_export/results/ablation/ablation_results.json
+  topkeys: ['config', 'results']
+  signals: ['822', '5.44', '7.94', 'obb']
+  metrics: {'ade_mean': 3.248, 'fde_mean': 7.513, 'pt_col_pct': 26.443, 'obb_col_pct': 55.122, 'feasibility_pct': 86.892}
+
+/usrhomes/d1551/safedag_export/results/ablation_results.json
+  topkeys: ['no_prov', 'with_prov']
+  signals: ['ca-lstm']
+  metrics: {'ade': 3.832, 'fde': 9.046, 'collision_rate': 31.591, 'ade_degradation': -3.28, 'col_degradation': 42.583}
+
+/usrhomes/d1551/safedag_export/results/challenger_advnusc_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'DA-CA-LSTM (ours)']
+  signals: ['ca-lstm']
+  metrics: {'ade': 3.585, 'fde': 9.097, 'collision_rate': 20.761, 'ade_degradation_pct': 0.0, 'col_degradation_pp': 49.128}
+
+/usrhomes/d1551/safedag_export/results/collision_avoidance_results.json
+  topkeys: ['Low (λ=0.3)', 'Medium (λ=2.0)', 'High (λ=5.0)', 'Extreme (λ=10.0)']
+  signals: []
+  metrics: {'lambda_col': 0.3, 'ade': 8.537, 'fde': 17.848, 'collision_rate_raw': 45.145, 'collision_rate_safe': 45.145}
+
+/usrhomes/d1551/safedag_export/results/config_experiments.json
+  topkeys: ['config_a', 'config_b', 'config_c', 'config_d']
+  signals: ['ca-lstm', 'safedag-lstm', '4.11', '4.22']
+  metrics: {'ade': 4.096, 'fde': 9.328, 'col_rate': 1.13}
+
+/usrhomes/d1551/safedag_export/results/eval_mm_CC.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', 'obb']
+  metrics: {'ade_minK_mean': 1.068, 'ade_top1_mean': 3.508, 'ade_chosen_mean': 4.744, 'fde_chosen_mean': 10.414, 'chosen_point_col_pct': 0.377, 'chosen_obb_col_pct': 7.165, 'chosen_feasible_pct': 99.686, 'any_feasible_pct': 100.0}
+
+/usrhomes/d1551/safedag_export/results/eval_mm_CN.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', 'obb']
+  metrics: {'ade_minK_mean': 3.591, 'ade_top1_mean': 5.898, 'ade_chosen_mean': 6.861, 'fde_chosen_mean': 15.04, 'chosen_point_col_pct': 0.173, 'chosen_obb_col_pct': 4.452, 'chosen_feasible_pct': 99.719, 'any_feasible_pct': 99.968}
+
+/usrhomes/d1551/safedag_export/results/eval_mm_NC.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', 'obb']
+  metrics: {'ade_minK_mean': 1.32, 'ade_top1_mean': 3.407, 'ade_chosen_mean': 4.813, 'fde_chosen_mean': 10.906, 'chosen_point_col_pct': 0.377, 'chosen_obb_col_pct': 5.594, 'chosen_feasible_pct': 99.623, 'any_feasible_pct': 100.0}
+
+/usrhomes/d1551/safedag_export/results/eval_mm_NN.json
+  topkeys: ['config', 'splits']
+  signals: ['safedag_mm', 'ade_chosen', 'ade_mink', 'ade_top1', 'num_modes', '822', '5.44', '7.94', 'obb']
+  metrics: {'ade_minK_mean': 1.311, 'ade_top1_mean': 3.248, 'ade_chosen_mean': 5.441, 'fde_chosen_mean': 12.373, 'chosen_point_col_pct': 0.281, 'chosen_obb_col_pct': 4.463, 'chosen_feasible_pct': 99.6, 'any_feasible_pct': 99.946}
+
+/usrhomes/d1551/safedag_export/results/evaluation_results.json
+  topkeys: ['Baseline LSTM_clean', 'Baseline LSTM_adv', 'Baseline LSTM_degradation', 'CA-LSTM_clean', 'CA-LSTM_adv', 'CA-LSTM_degradation', 'DA-CA-LSTM (ours)_clean', 'DA-CA-LSTM (ours)_adv', 'DA-CA-LSTM (ours)_degradation']
+  signals: ['ca-lstm', '822']
+  metrics: {'ade': 3.601, 'fde': 8.779, 'collision_rate': 33.277, 'ade_increase_pct': 0.0, 'collision_rate_increase': 43.695}
+
+/usrhomes/d1551/safedag_export/results/feasibility_challenger.json
+  topkeys: ['config', 'splits']
+  signals: ['822', '4.11', '4.22']
+  metrics: {'feasible_count': 463, 'feasible_pct': 14.694}
+
+/usrhomes/d1551/safedag_export/results/feasibility_nuscenes.json
+  topkeys: ['config', 'splits']
+  signals: []
+  metrics: {'feasible_count': 427, 'feasible_pct': 2.879}
+
+/usrhomes/d1551/safedag_export/results/final_challenger_comparison.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.683, 'fde': 9.843, 'collision_rate': 35.11, 'ade_degradation': 0.0, 'col_degradation': 39.812}
+
+/usrhomes/d1551/safedag_export/results/final_challenger_comparison_v2.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', 'seed_stats', '822']
+  metrics: {'ade': 3.416, 'ade_std': 2.242, 'fde': 7.979, 'fde_std': 5.789, 'collision_rate': 32.602, 'ade_degradation': 0.0, 'col_degradation': 37.618, 'clean_col_mean': 33.02, 'clean_col_std': 0.391, 'adv_col_mean': 67.189, 'adv_col_std': 2.713, 'clean_ade_mean': 3.592, 'clean_ade_std': 0.153, 'adv_ade_mean': 3.592}
+
+/usrhomes/d1551/safedag_export/results/final_challenger_comprehensive.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.416, 'ade_ci': 0.0, 'ade_std': 2.242, 'ade_std_ci': 0.0, 'fde': 7.979, 'fde_ci': 0.0, 'fde_std': 5.789, 'fde_std_ci': 0.0, 'collision_rate': 32.602, 'collision_rate_ci': 0.0, 'ade_degradation': 0.0, 'col_degradation': 37.618}
+
+/usrhomes/d1551/safedag_export/results/final_challenger_hard_safety.json
+  topkeys: ['dataset', 'safety_radius', 'clean', 'adversarial', 'timestamp']
+  signals: []
+  metrics: {'soft_ade': 3.37, 'soft_col_rate': 3.135, 'hard_ade': 3.411, 'hard_col_rate': 0.0, 'hard_col_count': 0}
+
+/usrhomes/d1551/safedag_export/results/final_challenger_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm']
+  metrics: {'ade': 3.71, 'fde': 9.728, 'collision_rate': 31.975, 'ade_degradation': 0.0, 'col_degradation': 29.781}
+
+/usrhomes/d1551/safedag_export/results/final_mm_challenger_history.json
+  topkeys: <list len 56>
+  signals: ['822', '4.11', '4.22', '5.44']
+  metrics: {'collision': 0.569, 'val_minK_ade': 17.699, 'val_top1_ade': 17.699, 'val_minK_fde': 34.844, 'best_minK_ade': 17.699}
+
+/usrhomes/d1551/safedag_export/results/final_mm_nuscenes_history.json
+  topkeys: <list len 49>
+  signals: ['822', '4.22']
+  metrics: {'collision': 0.141, 'val_minK_ade': 6.319, 'val_top1_ade': 8.548, 'val_minK_fde': 14.466, 'best_minK_ade': 6.319}
+
+/usrhomes/d1551/safedag_export/results/final_nuscenes_comparison.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.697, 'fde': 8.832, 'collision_rate': 21.34, 'ade_degradation': 0.0, 'col_degradation': 48.784}
+
+/usrhomes/d1551/safedag_export/results/final_nuscenes_comparison_v2.json
+  topkeys: ['SafeDAG-LSTM (ours)']
+  signals: ['safedag-lstm', 'seed_stats', '822']
+  metrics: {'ade': 4.098, 'ade_std': 3.091, 'fde': 9.463, 'fde_std': 7.925, 'collision_rate': 1.621, 'ade_degradation': 0.895, 'col_degradation': 6.105, 'clean_col_mean': 1.477, 'clean_col_std': 0.243, 'adv_col_mean': 6.897, 'adv_col_std': 0.587, 'clean_ade_mean': 4.214, 'clean_ade_std': 0.087, 'adv_ade_mean': 4.2}
+
+/usrhomes/d1551/safedag_export/results/final_nuscenes_comprehensive.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'Trajectron++', 'QCNet', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm', '822']
+  metrics: {'ade': 3.675, 'ade_ci': 0.0, 'ade_std': 3.008, 'ade_std_ci': 0.0, 'fde': 8.779, 'fde_ci': 0.0, 'fde_std': 7.552, 'fde_std_ci': 0.0, 'collision_rate': 21.07, 'collision_rate_ci': 0.0, 'ade_degradation': 0.0, 'col_degradation': 47.38}
+
+/usrhomes/d1551/safedag_export/results/final_nuscenes_hard_safety.json
+  topkeys: ['dataset', 'safety_radius', 'clean', 'adversarial', 'timestamp']
+  signals: []
+  metrics: {'soft_ade': 4.098, 'soft_col_rate': 1.567, 'hard_ade': 4.106, 'hard_col_rate': 0.0, 'hard_col_count': 0}
+
+/usrhomes/d1551/safedag_export/results/final_nuscenes_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm']
+  metrics: {'ade': 3.659, 'fde': 8.765, 'collision_rate': 20.043, 'ade_degradation': 0.0, 'col_degradation': 50.675}
+
+/usrhomes/d1551/safedag_export/results/final_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'SafeDAG-LSTM (ours)']
+  signals: ['ca-lstm', 'safedag-lstm']
+  metrics: {'ade': 3.602, 'fde': 9.337, 'collision_rate': 26.019, 'ade_degradation': 0.0, 'col_degradation': 43.887}
+
+/usrhomes/d1551/safedag_export/results/hard_safety_v2_challenger.json
+  topkeys: ['config', 'splits']
+  signals: ['5.44', 'obb']
+  metrics: {'point_collisions': 470, 'obb_collisions': 723, 'point_collision_rate_pct': 14.916, 'obb_collision_rate_pct': 22.945, 'ade_mean': 12.836, 'fde_mean': 23.892}
+
+/usrhomes/d1551/safedag_export/results/hard_safety_v2_nuscenes.json
+  topkeys: ['config', 'splits']
+  signals: ['obb']
+  metrics: {'point_collisions': 2196, 'obb_collisions': 3606, 'point_collision_rate_pct': 14.808, 'obb_collision_rate_pct': 24.316, 'ade_mean': 7.697, 'fde_mean': 17.257}
+
+/usrhomes/d1551/safedag_export/results/nuscenes_results.json
+  topkeys: ['Baseline LSTM', 'CA-LSTM', 'DA-CA-LSTM (ours)']
+  signals: ['ca-lstm', '822']
+  metrics: {'ade': 3.713, 'fde': 8.704, 'collision_rate': 32.738, 'ade_degradation_pct': 0.0, 'col_degradation_pp': 44.336}
+

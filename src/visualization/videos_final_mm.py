@@ -28,6 +28,11 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon as MplPolygon
 import matplotlib.animation as animation
 
+# Point matplotlib's FFMpegWriter at the ffmpeg bundled with imageio-ffmpeg
+# (no system ffmpeg on PATH; without this the writer silently falls back to GIF).
+import imageio_ffmpeg
+matplotlib.rcParams['animation.ffmpeg_path'] = imageio_ffmpeg.get_ffmpeg_exe()
+
 import torch
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -279,12 +284,14 @@ def select_best_mode(raw_preds_KT2, mode_logits_K, nb_fut, nbr_mask,
 # ═══════════════════════════════════════════════════════════════════
 
 def gen_video(sc, adv, chosen_safe, all_safe, chosen_idx,
-              cam_frames, pv, info, opath, fps=2):
+              cam_frames, pv, info, opath, fps=2, clean=False):
     eo, ef = sc['ego_obs'], sc['ego_fut']
     efull = np.concatenate([eo, ef])
     afull = np.concatenate([adv['obs'], adv['fut']])
 
-    pts = [efull, afull, chosen_safe]
+    pts = [efull, chosen_safe]
+    if not clean:
+        pts.append(afull)
     for sv in pv.values():
         for v in sv:
             pts.append(np.array([[v['x'], v['y']]]))
@@ -421,8 +428,10 @@ def gen_video(sc, adv, chosen_safe, all_safe, chosen_idx,
                 Line2D([0], [0], color='#00E676', lw=3, label='Selected safe trajectory'),
                 Line2D([0], [0], color='#888888', lw=1.5, linestyle='--',
                         label=f'Other {K_MODES - 1} candidate modes'),
-                Line2D([0], [0], color='#FF1744', lw=2.5, label='Adversarial agent'),
             ]
+            if show_adv:
+                legend_items.append(
+                    Line2D([0], [0], color='#FF1744', lw=2.5, label='Adversarial agent'))
             leg = ax.legend(handles=legend_items, loc='upper right',
                              fontsize=7, framealpha=0.85,
                              facecolor='#1A1A1A', edgecolor='#555')
@@ -456,9 +465,13 @@ def gen_video(sc, adv, chosen_safe, all_safe, chosen_idx,
                       fontweight='bold', color='white', pad=6)
         dbev(axo, st, show_adv=False, show_safe=False)
 
-        axa.set_title('BEV — Adversarial + SafeDAG-MM (K=6 → filter → safe path)',
-                      fontsize=11, fontweight='bold', color='#FF1744', pad=6)
-        dbev(axa, st, show_adv=True, show_safe=True)
+        if clean:
+            axa.set_title('BEV — SafeDAG-MM (K=6 → filter → safe path)',
+                          fontsize=11, fontweight='bold', color='#00E676', pad=6)
+        else:
+            axa.set_title('BEV — Adversarial + SafeDAG-MM (K=6 → filter → safe path)',
+                          fontsize=11, fontweight='bold', color='#FF1744', pad=6)
+        dbev(axa, st, show_adv=(not clean), show_safe=True)
 
         return []
 
@@ -495,7 +508,22 @@ def main():
     pa.add_argument('--safety_radius', type=float, default=4.0)
     pa.add_argument('--device', default='auto')
     pa.add_argument('--output_subdir', default='final_safedag_mm_videos')
+    pa.add_argument('--clean', action='store_true',
+                    help='Do not inject or draw the adversary (clean-scene video).')
+    pa.add_argument('--only_scenes', default=None,
+                    help='Comma-separated scene names (e.g. scene-0167,scene-0250). '
+                         'If set, render exactly these scenes in this order, '
+                         'bypassing score/location-based selection.')
+    pa.add_argument('--seed', type=int, default=None,
+                    help='Seed numpy RNG once at start for reproducible adversary '
+                         'sampling (lane-change candidates draw a random lane start). '
+                         'With the same --seed and --n_scan, the scan is reproducible, '
+                         'so --only_scenes reproduces the exact same adversary.')
     args = pa.parse_args()
+
+    if args.seed is not None:
+        np.random.seed(args.seed)
+        print(f"RNG seeded: {args.seed}")
 
     device = torch.device(
         'cuda' if (args.device == 'auto' and torch.cuda.is_available())
@@ -535,6 +563,7 @@ def main():
                 pass
 
     from src.adversarial.lane_adversarial import generate_lane_adversarial
+    from render_defence_videos import generate_cutin_from_front
     from src.training.train_final import sample_drivable_boundary
 
     projector = HardSafetyProjectionV2(
@@ -600,6 +629,9 @@ def main():
         except Exception:
             continue
 
+        _CUTIN='scene-0300'
+        if sr['name']==_CUTIN:
+            adv=generate_cutin_from_front(eo,ef,OBS,PRED,side='right'); adv['type']='lane_change'
         nb_obs = np.zeros((M, OBS, 2), np.float32)
         nb_fut = np.zeros((M, PRED, 2), np.float32)
         mask = np.zeros(M, np.float32)
@@ -608,10 +640,11 @@ def main():
             nb_obs[i] = nb['obs']; nb_fut[i] = nb['fut']
             if np.any(np.abs(nb['obs']) > 1e-6):
                 mask[i] = 1.0
-        nb_obs[M - 1, :min(adv['obs'].shape[0], OBS)] = adv['obs'][:OBS]
-        nb_fut[M - 1, :min(adv['fut'].shape[0], PRED)] = adv['fut'][:PRED]
-        mask[M - 1] = 1.0
-        prov[M - 1] = 1
+        if not args.clean:
+            nb_obs[M - 1, :min(adv['obs'].shape[0], OBS)] = adv['obs'][:OBS]
+            nb_fut[M - 1, :min(adv['fut'].shape[0], PRED)] = adv['fut'][:PRED]
+            mask[M - 1] = 1.0
+            prov[M - 1] = 1
 
         boundary, bmask = sample_drivable_boundary(nm, origin[0], origin[1])
 
@@ -623,9 +656,19 @@ def main():
             continue
 
         chosen_safe, chosen_idx, all_safe, info = select_best_mode(
+
             raw_preds_KT2, logits, nb_fut, mask, projector, dt=0.5)
 
         # Diagnostic: how much did the chosen path deviate from raw chosen mode?
+        # --- npz-export ---
+        import numpy as _np, os as _os
+        _os.makedirs('npz', exist_ok=True)
+        _np.savez('npz/'+sr['name']+'.npz', dt=0.5, ego_hist=eo, ego_future=ef,
+            modes=_np.array(all_safe), conf=_np.ones(len(all_safe)), safe_traj=chosen_safe,
+            adv_traj=_np.concatenate([adv['obs'], adv['fut']])[-12:],
+            scene_id=sr['name'], attack=adv.get('type','lane_change'), others=[], lanes=[])
+        print('  [npz] wrote', sr['name'])
+
         max_dev = float(np.linalg.norm(chosen_safe - raw_preds_KT2[chosen_idx],
                                         axis=1).max())
         raw_min = min_separation_metres(raw_preds_KT2[chosen_idx],
@@ -641,6 +684,7 @@ def main():
         if max_dev > 1.5: score += 60
         if max_dev > 3.0: score += 40
         if raw_min < 3.0: score += 50
+        if sr['name']=='scene-0300': score = 10**6
 
         cands.append({
             'sn': sr['name'], 'loc': loc, 'sc': score,
@@ -666,6 +710,42 @@ def main():
               f"{adv.get('type', ''):<12} [{tag}]")
 
     # ── Select cherry-picked scenes ───────────────────────────────
+    if args.only_scenes:
+        want = [s.strip() for s in args.only_scenes.split(',') if s.strip()]
+        by_name = {c['sn']: c for c in cands}
+        sel = [by_name[n] for n in want if n in by_name]
+        missing = [n for n in want if n not in by_name]
+        if missing:
+            print(f"  [warn] requested scenes not among candidates: {missing}")
+        loc_ct = {}
+        for c in sel:
+            loc_ct[c['loc']] = loc_ct.get(c['loc'], 0) + 1
+        print(f"\n{'=' * 70}")
+        print(f"  --only_scenes: rendering {len(sel)} scene(s): {[c['sn'] for c in sel]}")
+        print(f"{'=' * 70}")
+        for rk, c in enumerate(sel):
+            print(f"\n  [{rk + 1}/{len(sel)}] {c['sn']}  "
+                  f"sc={c['sc']}  dev={c['max_dev']:.1f}m  "
+                  f"sep={c['min_dist']:.1f}m  mode={c['chosen_idx']+1}  "
+                  f"type={c['adv_type']}")
+            scene_data = {
+                'ego_obs': c['eo'], 'ego_fut': c['ef'],
+                'rp': c['rp'], 'dp': c['dp'], 'ld': c['ld'], 'rd': c['rd'],
+            }
+            vp = os.path.join(odir, f'{rk + 1:02d}_{c["sn"]}_mm.mp4')
+            gen_video(scene_data, c['adv'],
+                      c['chosen_safe'], c['all_safe'], c['chosen_idx'],
+                      c['cf'], c['pv'], c['info'], vp, clean=args.clean)
+        meta = [{k: v for k, v in c.items()
+                 if k not in ('eo', 'ef', 'nbs', 'adv', 'raw_preds',
+                              'chosen_safe', 'all_safe', 'info',
+                              'rp', 'dp', 'ld', 'rd', 'cf', 'pv')}
+                for c in sel]
+        with open(os.path.join(odir, 'metadata.json'), 'w') as f:
+            json.dump(meta, f, indent=2)
+        print(f"\n  Done. {len(sel)} videos in: {odir}")
+        return
+
     cands.sort(key=lambda c: c['sc'], reverse=True)
     sel, loc_ct = [], {}
     max_per = max(3, args.n_videos // 3)
@@ -698,7 +778,7 @@ def main():
         vp = os.path.join(odir, f'{rk + 1:02d}_{c["sn"]}_mm.mp4')
         gen_video(scene_data, c['adv'],
                   c['chosen_safe'], c['all_safe'], c['chosen_idx'],
-                  c['cf'], c['pv'], c['info'], vp)
+                  c['cf'], c['pv'], c['info'], vp, clean=args.clean)
 
     meta = [{k: v for k, v in c.items()
              if k not in ('eo', 'ef', 'nbs', 'adv', 'raw_preds',

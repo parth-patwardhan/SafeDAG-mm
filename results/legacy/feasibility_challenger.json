@@ -1,0 +1,254 @@
+{
+  "config": {
+    "checkpoint": "/no_backups/d1551/d1551/checkpoints/final_challenger/safedag.pt",
+    "clean_cache": "/no_backups/d1551/d1551/data/adversarial_cache/challenger_advnusc/challenger_advnusc_base.pkl",
+    "adv_cache": "/no_backups/d1551/d1551/data/adversarial_cache/challenger_advnusc/challenger_advnusc_adv_val.pkl",
+    "output_json": "/no_backups/d1551/d1551/results/feasibility_challenger.json",
+    "safety_radius": 4.0,
+    "max_iters": 24,
+    "shift_step": 0.25,
+    "dt": 0.5,
+    "a_lon_lim": 8.0,
+    "a_lat_lim": 5.0,
+    "yaw_rate_lim": 0.8,
+    "jerk_lim": 10.0,
+    "max_samples": 0,
+    "device": "auto"
+  },
+  "splits": [
+    {
+      "label": "clean__model_only",
+      "apply_projection": false,
+      "apply_smoother": false,
+      "n_samples": 3151,
+      "feasible_count": 463,
+      "feasible_pct": 14.693748016502697,
+      "violation_counts": {
+        "a_lon": 991,
+        "a_lat": 1075,
+        "yaw_rate": 2453,
+        "jerk": 1046
+      },
+      "violation_pct": {
+        "a_lon": 31.45033322754681,
+        "a_lat": 34.116153602031105,
+        "yaw_rate": 77.84830212630911,
+        "jerk": 33.19581085369724
+      },
+      "peak_mean": {
+        "a_lon_max": 5.94867082442057,
+        "a_lat_max": 4.002605528834393,
+        "yaw_rate_max": 1.8188197729947988,
+        "jerk_max": 8.628759399439474
+      },
+      "peak_p95": {
+        "a_lon_max": 11.531851244722159,
+        "a_lat_max": 10.363087575807489,
+        "yaw_rate_max": 4.591813229022804,
+        "jerk_max": 22.074283557416962
+      },
+      "peak_max": {
+        "a_lon_max": 17.858677652630632,
+        "a_lat_max": 17.233427632432807,
+        "yaw_rate_max": 6.268432841285951,
+        "jerk_max": 43.12524935710881
+      },
+      "elapsed_seconds": 16.391558170318604
+    },
+    {
+      "label": "clean__hard_safety_v2",
+      "apply_projection": true,
+      "apply_smoother": false,
+      "n_samples": 3151,
+      "feasible_count": 444,
+      "feasible_pct": 14.09076483655982,
+      "violation_counts": {
+        "a_lon": 863,
+        "a_lat": 1298,
+        "yaw_rate": 2503,
+        "jerk": 1206
+      },
+      "violation_pct": {
+        "a_lon": 27.388130752142175,
+        "a_lat": 41.19327197715011,
+        "yaw_rate": 79.43509996826404,
+        "jerk": 38.27356394795303
+      },
+      "peak_mean": {
+        "a_lon_max": 5.849817409115981,
+        "a_lat_max": 4.798834719292141,
+        "yaw_rate_max": 2.0326271232385094,
+        "jerk_max": 9.992757725412586
+      },
+      "peak_p95": {
+        "a_lon_max": 11.608464204251407,
+        "a_lat_max": 12.543395595145217,
+        "yaw_rate_max": 5.137009751223241,
+        "jerk_max": 24.654298060908932
+      },
+      "peak_max": {
+        "a_lon_max": 33.51746423836536,
+        "a_lat_max": 31.177709478064997,
+        "yaw_rate_max": 6.282219081784968,
+        "jerk_max": 87.91696458726065
+      },
+      "elapsed_seconds": 27.614187240600586
+    },
+    {
+      "label": "clean__proj_plus_smoother",
+      "apply_projection": true,
+      "apply_smoother": true,
+      "n_samples": 3151,
+      "feasible_count": 2839,
+      "feasible_pct": 90.0983814662012,
+      "violation_counts": {
+        "a_lon": 0,
+        "a_lat": 311,
+        "yaw_rate": 0,
+        "jerk": 1
+      },
+      "violation_pct": {
+        "a_lon": 0.0,
+        "a_lat": 9.869882576959697,
+        "yaw_rate": 0.0,
+        "jerk": 0.031735956839098696
+      },
+      "peak_mean": {
+        "a_lon_max": 4.221983171302884,
+        "a_lat_max": 2.74688901101014,
+        "yaw_rate_max": 0.7266908842525629,
+        "jerk_max": 4.044159328880148
+      },
+      "peak_p95": {
+        "a_lon_max": 6.907541770692887,
+        "a_lat_max": 5.225172409098978,
+        "yaw_rate_max": 0.7840000000000042,
+        "jerk_max": 8.059816989251765
+      },
+      "peak_max": {
+        "a_lon_max": 7.8377569541954095,
+        "a_lat_max": 9.202594028524187,
+        "yaw_rate_max": 0.7840000000000149,
+        "jerk_max": 12.33114781149871
+      },
+      "elapsed_seconds": 28.489192962646484
+    },
+    {
+      "label": "adversarial__model_only",
+      "apply_projection": false,
+      "apply_smoother": false,
+      "n_samples": 631,
+      "feasible_count": 179,
+      "feasible_pct": 28.367670364500793,
+      "violation_counts": {
+        "a_lon": 172,
+        "a_lat": 217,
+        "yaw_rate": 445,
+        "jerk": 203
+      },
+      "violation_pct": {
+        "a_lon": 27.258320126782888,
+        "a_lat": 34.389857369255154,
+        "yaw_rate": 70.5229793977813,
+        "jerk": 32.17115689381934
+      },
+      "peak_mean": {
+        "a_lon_max": 5.6389371748732495,
+        "a_lat_max": 4.164220526351478,
+        "yaw_rate_max": 1.9783765410194178,
+        "jerk_max": 8.184935887604155
+      },
+      "peak_p95": {
+        "a_lon_max": 10.791647025076799,
+        "a_lat_max": 11.669355124632075,
+        "yaw_rate_max": 5.489801655236017,
+        "jerk_max": 22.848998590526985
+      },
+      "peak_max": {
+        "a_lon_max": 11.65554466754626,
+        "a_lat_max": 14.012101936479967,
+        "yaw_rate_max": 6.236617259693673,
+        "jerk_max": 26.26557740968303
+      },
+      "elapsed_seconds": 3.2745769023895264
+    },
+    {
+      "label": "adversarial__hard_safety_v2",
+      "apply_projection": true,
+      "apply_smoother": false,
+      "n_samples": 631,
+      "feasible_count": 77,
+      "feasible_pct": 12.202852614896988,
+      "violation_counts": {
+        "a_lon": 222,
+        "a_lat": 387,
+        "yaw_rate": 538,
+        "jerk": 329
+      },
+      "violation_pct": {
+        "a_lon": 35.182250396196515,
+        "a_lat": 61.33122028526149,
+        "yaw_rate": 85.26148969889064,
+        "jerk": 52.139461172741676
+      },
+      "peak_mean": {
+        "a_lon_max": 6.7698624186887,
+        "a_lat_max": 6.8710271745195,
+        "yaw_rate_max": 2.778768272889703,
+        "jerk_max": 14.325217683958408
+      },
+      "peak_p95": {
+        "a_lon_max": 14.793192980204307,
+        "a_lat_max": 17.02485518421682,
+        "yaw_rate_max": 5.6682512638400055,
+        "jerk_max": 42.66854034650991
+      },
+      "peak_max": {
+        "a_lon_max": 29.727647238936783,
+        "a_lat_max": 28.238943970651032,
+        "yaw_rate_max": 6.273991869202869,
+        "jerk_max": 108.21199010821559
+      },
+      "elapsed_seconds": 7.36688756942749
+    },
+    {
+      "label": "adversarial__proj_plus_smoother",
+      "apply_projection": true,
+      "apply_smoother": true,
+      "n_samples": 631,
+      "feasible_count": 537,
+      "feasible_pct": 85.10301109350237,
+      "violation_counts": {
+        "a_lon": 0,
+        "a_lat": 94,
+        "yaw_rate": 0,
+        "jerk": 0
+      },
+      "violation_pct": {
+        "a_lon": 0.0,
+        "a_lat": 14.896988906497624,
+        "yaw_rate": 0.0,
+        "jerk": 0.0
+      },
+      "peak_mean": {
+        "a_lon_max": 4.201107611714518,
+        "a_lat_max": 3.07184878372526,
+        "yaw_rate_max": 0.7409640039747643,
+        "jerk_max": 4.109316596791607
+      },
+      "peak_p95": {
+        "a_lon_max": 6.815850150291775,
+        "a_lat_max": 6.176527495156295,
+        "yaw_rate_max": 0.7840000000000042,
+        "jerk_max": 7.930802402300801
+      },
+      "peak_max": {
+        "a_lon_max": 7.789079150609975,
+        "a_lat_max": 8.853992261168894,
+        "yaw_rate_max": 0.7840000000000185,
+        "jerk_max": 9.934806049513911
+      },
+      "elapsed_seconds": 7.521920680999756
+    }
+  ]
+}
